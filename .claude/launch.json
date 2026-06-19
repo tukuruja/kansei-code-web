@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "yotei-trial-local",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/Users/akimoto/yotei-native-seal-20261111/records/20261114-trial/scripts/static-server.cjs",
+        "/Users/akimoto/yotei-native-seal-20261111/native/integration/host-ios/host-app/App/App/public",
+        "8765"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "yotei-trial-company",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "/Users/akimoto/yotei-native-seal-20261111/records/20261114-trial/scripts/static-server-company.cjs",
+        "/Users/akimoto/yotei-native-seal-20261111/native/integration/host-ios/host-app/App/App/public",
+        "8766"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "yotei-trial-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/akimoto/yotei-local-trial-20261114/web && exec ./node_modules/.bin/vite --port 8767 --strictPort --host localhost"
+      ],
+      "port": 8767
+    }
+  ]
+}

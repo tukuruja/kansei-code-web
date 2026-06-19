@@ -1,0 +1,590 @@
+{
+  "run": "mwp5vsvx",
+  "at": "2026-11-20T15:56:22.761Z",
+  "cases": [
+    {
+      "name": "1 同一受付番号・同内容の再送 schedule_save",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_same_result": true,
+        "no_change_on_resend": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "result": "saved",
+            "schedule": {
+              "id": "4d9bea73-e64f-4eb0-b044-bc449a2b0b4e",
+              "source": "app",
+              "status": "Active",
+              "content": "【試験】rp-schedule_save-mwp5vsvx",
+              "deleted": false,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "end_date": "2026-11-03",
+              "legacy_id": null,
+              "resources": [],
+              "site_name": "【試験】RP-site",
+              "start_date": "2026-11-03",
+              "updated_at": "2026-11-20T15:56:23.299806+00:00",
+              "legacy_notes": []
+            }
+          }
+        },
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "result": "saved",
+            "schedule": {
+              "id": "4d9bea73-e64f-4eb0-b044-bc449a2b0b4e",
+              "source": "app",
+              "status": "Active",
+              "content": "【試験】rp-schedule_save-mwp5vsvx",
+              "deleted": false,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "end_date": "2026-11-03",
+              "legacy_id": null,
+              "resources": [],
+              "site_name": "【試験】RP-site",
+              "start_date": "2026-11-03",
+              "updated_at": "2026-11-20T15:56:23.299806+00:00",
+              "legacy_notes": []
+            },
+            "duplicate": true
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "2 同一受付番号・別内容の再送 schedule_save",
+      "ok": true,
+      "checks": {
+        "rejected_or_same": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "request_reused",
+          "json": {
+            "result": "request_reused"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "1 同一受付番号・同内容の再送 report_save",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_same_result": true,
+        "no_change_on_resend": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "report": {
+              "id": "256666e0-6632-4a35-be7c-a9aa5bebc6ab",
+              "doc": {
+                "note": "【試験】rp-report_save-mwp5vsvx"
+              },
+              "mine": true,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "expenses": [],
+              "occ_date": "2026-11-03",
+              "submitted": false,
+              "created_at": "2026-11-20T15:56:23.453717+00:00",
+              "updated_at": "2026-11-20T15:56:23.453717+00:00",
+              "updated_by": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "author_name": null,
+              "schedule_id": "ddab4184-0cfa-4a9e-8804-b0848233f12f",
+              "submitted_at": null,
+              "money_visible": false,
+              "author_user_id": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "submitted_version": null,
+              "submitted_after_edit": false
+            },
+            "result": "saved"
+          }
+        },
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "report": {
+              "id": "256666e0-6632-4a35-be7c-a9aa5bebc6ab",
+              "doc": {
+                "note": "【試験】rp-report_save-mwp5vsvx"
+              },
+              "mine": true,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "expenses": [],
+              "occ_date": "2026-11-03",
+              "submitted": false,
+              "created_at": "2026-11-20T15:56:23.453717+00:00",
+              "updated_at": "2026-11-20T15:56:23.453717+00:00",
+              "updated_by": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "author_name": null,
+              "schedule_id": "ddab4184-0cfa-4a9e-8804-b0848233f12f",
+              "submitted_at": null,
+              "money_visible": false,
+              "author_user_id": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "submitted_version": null,
+              "submitted_after_edit": false
+            },
+            "result": "saved",
+            "duplicate": true
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "2 同一受付番号・別内容の再送 report_save",
+      "ok": true,
+      "checks": {
+        "rejected_or_same": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "request_reused",
+          "json": {
+            "result": "request_reused"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "1 同一受付番号・同内容の再送 master_save",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_same_result": true,
+        "no_change_on_resend": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "item": {
+              "id": "97bdbfa3-0486-4fbb-9c06-11d2538cba39",
+              "kind": "site",
+              "name": "【試験】rp-master_save-mwp5vsvx",
+              "hidden": false,
+              "status": "unconfirmed",
+              "address": null,
+              "version": 1,
+              "client_id": null,
+              "short_name": null,
+              "updated_at": "2026-11-20T15:56:23.617349+00:00",
+              "from_old_web": false,
+              "contract_type": null,
+              "money_visible": false
+            },
+            "result": "saved"
+          }
+        },
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "item": {
+              "id": "97bdbfa3-0486-4fbb-9c06-11d2538cba39",
+              "kind": "site",
+              "name": "【試験】rp-master_save-mwp5vsvx",
+              "hidden": false,
+              "status": "unconfirmed",
+              "address": null,
+              "version": 1,
+              "client_id": null,
+              "short_name": null,
+              "updated_at": "2026-11-20T15:56:23.617349+00:00",
+              "from_old_web": false,
+              "contract_type": null,
+              "money_visible": false
+            },
+            "result": "saved",
+            "duplicate": true
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "2 同一受付番号・別内容の再送 master_save",
+      "ok": true,
+      "checks": {
+        "rejected_or_same": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "request_reused",
+          "json": {
+            "result": "request_reused"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "1 同一受付番号・同内容の再送 receipt_reserve",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_same_result": true,
+        "no_change_on_resend": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "reserved",
+          "json": {
+            "result": "reserved",
+            "receipt": {
+              "id": "e584983f-45d6-4e31-a695-0683878407cb",
+              "mime": "image/jpeg",
+              "mine": true,
+              "note": "",
+              "items": [],
+              "status": "pending_upload",
+              "site_id": null,
+              "tax_yen": null,
+              "category": "expense",
+              "merchant": "【試験】rp-receipt_reserve-mwp5vsvx",
+              "occ_date": "2026-11-05",
+              "site_name": null,
+              "total_yen": 1500,
+              "admin_view": false,
+              "created_at": "2026-11-20T15:56:23.777325+00:00",
+              "expires_at": "2026-11-20T16:26:23.785612+00:00",
+              "size_bytes": 1234,
+              "tax_absent": true,
+              "fail_reason": null,
+              "schedule_id": "ddab4184-0cfa-4a9e-8804-b0848233f12f",
+              "receipt_date": "2026-11-05",
+              "submitted_at": null,
+              "submitted_by": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "report_reflected": false,
+              "submitted_by_name": null,
+              "ack_possible_duplicate": false
+            },
+            "storage_path": "262c5b6a-fa37-4a97-b480-154ab1e2c196/2026-11/e584983f-45d6-4e31-a695-0683878407cb.jpg"
+          }
+        },
+        {
+          "status": 200,
+          "result": "reserved",
+          "json": {
+            "result": "reserved",
+            "receipt": {
+              "id": "e584983f-45d6-4e31-a695-0683878407cb",
+              "mime": "image/jpeg",
+              "mine": true,
+              "note": "",
+              "items": [],
+              "status": "pending_upload",
+              "site_id": null,
+              "tax_yen": null,
+              "category": "expense",
+              "merchant": "【試験】rp-receipt_reserve-mwp5vsvx",
+              "occ_date": "2026-11-05",
+              "site_name": null,
+              "total_yen": 1500,
+              "admin_view": false,
+              "created_at": "2026-11-20T15:56:23.777325+00:00",
+              "expires_at": "2026-11-20T16:26:23.785612+00:00",
+              "size_bytes": 1234,
+              "tax_absent": true,
+              "fail_reason": null,
+              "schedule_id": "ddab4184-0cfa-4a9e-8804-b0848233f12f",
+              "receipt_date": "2026-11-05",
+              "submitted_at": null,
+              "submitted_by": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "report_reflected": false,
+              "submitted_by_name": null,
+              "ack_possible_duplicate": false
+            },
+            "duplicate": true,
+            "storage_path": "262c5b6a-fa37-4a97-b480-154ab1e2c196/2026-11/e584983f-45d6-4e31-a695-0683878407cb.jpg"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "2 同一受付番号・別内容の再送 receipt_reserve",
+      "ok": true,
+      "checks": {
+        "rejected_or_same": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "request_reused",
+          "json": {
+            "result": "request_reused"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "3 所属 inactive 後の保存",
+      "ok": true,
+      "checks": {
+        "forbidden": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "4 会社 suspended 後の保存",
+      "ok": true,
+      "checks": {
+        "forbidden": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "5 降格後に同じ受付番号で再送",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_forbidden": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "item": {
+              "id": "5b51ab5a-2ff5-4968-815f-4d6c583e273e",
+              "kind": "site",
+              "name": "【試験】rp-demote-mwp5vsvx",
+              "hidden": false,
+              "status": "unconfirmed",
+              "address": null,
+              "version": 1,
+              "client_id": null,
+              "short_name": null,
+              "updated_at": "2026-11-20T15:56:24.373718+00:00",
+              "from_old_web": false,
+              "contract_type": null,
+              "money_visible": false
+            },
+            "result": "saved"
+          }
+        },
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "6 セッション削除後に同じ受付番号で再送",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_forbidden": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "report": {
+              "id": "d7d480e1-5969-4afe-a8dd-5fafe01c9b2f",
+              "doc": {
+                "note": "【試験】rp-sess-mwp5vsvx"
+              },
+              "mine": true,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "expenses": [],
+              "occ_date": "2026-11-03",
+              "submitted": false,
+              "created_at": "2026-11-20T15:56:24.596543+00:00",
+              "updated_at": "2026-11-20T15:56:24.596543+00:00",
+              "updated_by": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "author_name": null,
+              "schedule_id": "ddab4184-0cfa-4a9e-8804-b0848233f12f",
+              "submitted_at": null,
+              "money_visible": false,
+              "author_user_id": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "submitted_version": null,
+              "submitted_after_edit": false
+            },
+            "result": "saved"
+          }
+        },
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "7 所属 inactive 後に同じ受付番号で再送",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_forbidden": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "result": "saved",
+            "schedule": {
+              "id": "9bb40edd-f29d-4d70-93fb-dc43ab043a1a",
+              "source": "app",
+              "status": "Active",
+              "content": "【試験】rp-inact-same-mwp5vsvx",
+              "deleted": false,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "end_date": "2026-11-03",
+              "legacy_id": null,
+              "resources": [],
+              "site_name": "【試験】RP-site",
+              "start_date": "2026-11-03",
+              "updated_at": "2026-11-20T15:56:24.877691+00:00",
+              "legacy_notes": []
+            }
+          }
+        },
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "8 会社 suspended 後に同じ受付番号で再送",
+      "ok": true,
+      "checks": {
+        "first_ok": true,
+        "resend_forbidden": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "saved",
+          "json": {
+            "report": {
+              "id": "46a8a6f8-36fb-477e-b81f-8a773226795d",
+              "doc": {
+                "note": "【試験】rp-susp-same-mwp5vsvx"
+              },
+              "mine": true,
+              "site_id": "d5656c7e-0738-493f-9c2f-e5468a2d3c8c",
+              "version": 1,
+              "expenses": [],
+              "occ_date": "2026-11-03",
+              "submitted": false,
+              "created_at": "2026-11-20T15:56:25.071377+00:00",
+              "updated_at": "2026-11-20T15:56:25.071377+00:00",
+              "updated_by": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "author_name": null,
+              "schedule_id": "ddab4184-0cfa-4a9e-8804-b0848233f12f",
+              "submitted_at": null,
+              "money_visible": false,
+              "author_user_id": "87893466-8731-44e3-89ac-e8ca8fbe5c3b",
+              "submitted_version": null,
+              "submitted_after_edit": false
+            },
+            "result": "saved"
+          }
+        },
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": []
+    },
+    {
+      "name": "9 ロック待ち中に所属 inactive",
+      "ok": true,
+      "checks": {
+        "forbidden_after_wait": true,
+        "no_change": true
+      },
+      "calls": [
+        {
+          "status": 200,
+          "result": "forbidden",
+          "json": {
+            "result": "forbidden"
+          }
+        }
+      ],
+      "changed_tables": [],
+      "was_waiting": true,
+      "waiting_sessions": "1",
+      "note": "was_waiting は参考（pg_stat_activity の観測タイミング依存）。判定は forbidden と行不変"
+    }
+  ],
+  "verdict": {
+    "pass": true,
+    "failed": []
+  }
+}

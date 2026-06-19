@@ -1,0 +1,2890 @@
+{
+  "label": "pre",
+  "run": "mwp5tc0a",
+  "at": "2026-11-20T15:54:27.382Z",
+  "script_sha256": "858d28d2dd7fe058787949e49d926d7df05c3162bab52644db2b6cb746ca396b",
+  "functions_md5": {
+    "invite_revoke": "00cfaca38c589cf4ea943534de00a3c3",
+    "member_reactivate": "ce031177f7b42cce68d54f8f691e45fd",
+    "member_set_name": "6deb8e92d9e637823aa7cf16ec3a1b5d",
+    "member_set_role": "7527f5a55f98f4e8fc3c7821c49506f5",
+    "pipeline_delete": "18f26dc7e1dfbe38fc591f349a43a8af",
+    "pipeline_save": "7a1927fc9ac83d78bcd25353251ac35f",
+    "schedule_delete": "750e5a2187e458bebef2426af77212bf",
+    "schedule_save": "8f8ffe800ff030b16cc23dfe0fa3d52b",
+    "site_library_rpc": "af3999bac7f0190afcfb255e54a6eb58"
+  },
+  "cases": [
+    {
+      "fn": "schedule_save",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "108f795c-daf7-4bc5-a7dc-58cac5229483",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-03",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-03",
+            "updated_at": "2026-11-20T15:54:28.763262+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "6aab52cf-e4da-40a0-a1f5-83042d73f259",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-03",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-03",
+            "updated_at": "2026-11-20T15:54:28.828975+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "changed_tables": [
+        "schedule_requests",
+        "schedule_sync_rev",
+        "schedules"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13230
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13230
+    },
+    {
+      "fn": "schedule_save (受付番号の鍵)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "17211014-9778-458c-beab-8078b207506f",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw-req",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-03",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-03",
+            "updated_at": "2026-11-20T15:54:30.663746+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "b95f2afb-c870-4136-915b-5ddff2da450f",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw-req",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-03",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-03",
+            "updated_at": "2026-11-20T15:54:30.725987+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "changed_tables": [
+        "schedule_requests",
+        "schedule_sync_rev",
+        "schedules"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13245
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13245
+    },
+    {
+      "fn": "schedule_save (記録済み結果の再送)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": true
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "64811bfc-879d-4198-b8c2-d631cc76c75a",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw-replay-c",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-04",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-04",
+            "updated_at": "2026-11-20T15:54:32.605499+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "98a4ead2-ba0d-4b2b-bde3-96621f888d1d",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw-replay",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-04",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-04",
+            "updated_at": "2026-11-20T15:54:32.615045+00:00",
+            "legacy_notes": []
+          },
+          "duplicate": true
+        }
+      },
+      "changed_tables": [],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13260
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13260
+    },
+    {
+      "fn": "pipeline_save (記録済み結果の再送)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": true
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】lw-pl-c",
+            "created_at": "2026-11-20T15:54:34.565752+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:34.565752+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】lw-pl-replay",
+            "created_at": "2026-11-20T15:54:34.574318+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:34.574318+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "replayed": true,
+          "auto_assigned": false
+        }
+      },
+      "changed_tables": [],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13275
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13275
+    },
+    {
+      "fn": "member_set_role (降格)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "general",
+          "role": "foreman",
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "admin",
+          "role": "office",
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "schedule_sync_rev",
+        "tenant_memberships"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13297
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13297
+    },
+    {
+      "fn": "site_library_rpc (降格・管理者限定文書の download)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": true
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "mime": "image/jpeg",
+            "sha256": "f6ef8b086ac085c3aa4c66ae4f6472933e99e9247c6fdd1f64601bba9104915d",
+            "status": "ready",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:54:28.216457+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "9506a88b-fef3-4524-bb42-f78a52680502",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/9506a88b-fef3-4524-bb42-f78a52680502/8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "adm.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": null,
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "mime": "image/jpeg",
+            "sha256": "f6ef8b086ac085c3aa4c66ae4f6472933e99e9247c6fdd1f64601bba9104915d",
+            "status": "ready",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:54:28.216457+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "9506a88b-fef3-4524-bb42-f78a52680502",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/9506a88b-fef3-4524-bb42-f78a52680502/8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "adm.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": null,
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "changed_tables": [],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13312
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13312
+    },
+    {
+      "fn": "site_library_rpc (降格・prepare 既存ファイル)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": true
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "mime": "image/jpeg",
+            "sha256": "f6ef8b086ac085c3aa4c66ae4f6472933e99e9247c6fdd1f64601bba9104915d",
+            "status": "ready",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:54:28.216457+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "9506a88b-fef3-4524-bb42-f78a52680502",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/9506a88b-fef3-4524-bb42-f78a52680502/8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "adm.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": null,
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "mime": "image/jpeg",
+            "sha256": "f6ef8b086ac085c3aa4c66ae4f6472933e99e9247c6fdd1f64601bba9104915d",
+            "status": "ready",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:54:28.216457+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "9506a88b-fef3-4524-bb42-f78a52680502",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/9506a88b-fef3-4524-bb42-f78a52680502/8c416fa1-8d73-4561-8633-e5d0134f76ff",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "adm.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": null,
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "changed_tables": [],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13327
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13327
+    },
+    {
+      "fn": "pipeline_save (関連現場の行待ち)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】lw-pl-site",
+            "created_at": "2026-11-20T15:54:43.063532+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:43.063532+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】lw-pl-site",
+            "created_at": "2026-11-20T15:54:43.124347+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:43.124347+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "changed_tables": [
+        "site_pipeline_requests",
+        "site_pipeline"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13342
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13342
+    },
+    {
+      "fn": "member_reactivate (名簿行の待ち)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": false,
+        "denied_after_wait": false,
+        "no_change": true
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "general",
+          "role": "worker",
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "general",
+          "role": "worker",
+          "result": "ok"
+        }
+      },
+      "changed_tables": [],
+      "blocked_sessions": [],
+      "holder_pid": 13358
+    },
+    {
+      "fn": "member_set_name (別の値)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "schedule_sync_rev",
+        "tenant_memberships"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13380
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13380
+    },
+    {
+      "fn": "pipeline_save (現場名で補う分岐)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】LW-site",
+            "created_at": "2026-11-20T15:54:49.173793+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:49.173793+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.173793+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.173793+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "1deb92cc-8308-4df3-8ce0-56c81c71bf21",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】LW-site",
+            "created_at": "2026-11-20T15:54:49.23611+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:49.23611+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "1deb92cc-8308-4df3-8ce0-56c81c71bf21",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.23611+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.23611+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.173793+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.173793+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "changed_tables": [
+        "site_pipeline_requests",
+        "site_pipeline"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13395
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13395
+    },
+    {
+      "fn": "member_reactivate (office 対象・owner→office 降格)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": false,
+        "denied_after_wait": false,
+        "no_change": true
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "admin",
+          "role": "office",
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "admin",
+          "role": "office",
+          "result": "ok"
+        }
+      },
+      "changed_tables": [],
+      "blocked_sessions": [],
+      "holder_pid": 13412
+    },
+    {
+      "fn": "site_library_rpc (待ち中に資料庫を無効化)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "c197fa4a-2dc0-4ee5-afb1-b29f5473c5d3",
+            "mime": "application/octet-stream",
+            "sha256": "f7f4f73b9ce16e45ed3294a9b3872fa0984726fc5b48f77b2a6113b399569d17",
+            "status": "pending",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:54:53.159624+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "a29548ba-3829-412d-8bcf-9f33607a534b",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/a29548ba-3829-412d-8bcf-9f33607a534b/c197fa4a-2dc0-4ee5-afb1-b29f5473c5d3",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "cfg-c197fa.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": "2026-11-20T18:54:53.159624+00:00",
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "da23a11f-1911-4b2a-82a3-2cc5e2502ca7",
+            "mime": "application/octet-stream",
+            "sha256": "5715619e3e121c5f5e1a04d6b2cb4ddab029e4b4480fda132bfb8222ccab3d78",
+            "status": "pending",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:54:53.220975+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "e48e4d6e-ceef-49c7-b16a-1b81e3dde126",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/e48e4d6e-ceef-49c7-b16a-1b81e3dde126/da23a11f-1911-4b2a-82a3-2cc5e2502ca7",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "cfg-da23a1.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": "2026-11-20T18:54:53.220975+00:00",
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "site_documents",
+        "site_file_versions"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13427
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13427
+    },
+    {
+      "fn": "schedule_save (同期 rev 待ち中にセッション削除)",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "c4ef31c7-9a3f-4300-a04e-5fe91e4e45fb",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw-rev",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-05",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-05",
+            "updated_at": "2026-11-20T15:54:55.04573+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "result": "saved",
+          "schedule": {
+            "id": "2ab2c0c0-e4df-4fac-8ce1-d6c20687731e",
+            "source": "app",
+            "status": "Active",
+            "content": "【試験】lw-rev",
+            "deleted": false,
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "end_date": "2026-11-05",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": "【試験】LW-site",
+            "start_date": "2026-11-05",
+            "updated_at": "2026-11-20T15:54:55.107098+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "changed_tables": [
+        "schedule_requests",
+        "schedule_sync_rev",
+        "schedules"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13442
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13442
+    },
+    {
+      "fn": "schedule_delete",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "deleted",
+        "json": {
+          "result": "deleted",
+          "schedule": {
+            "id": "e6edb5bb-0f98-4bab-9718-25e2eb1e5135",
+            "source": "app",
+            "status": null,
+            "content": null,
+            "deleted": true,
+            "site_id": null,
+            "version": 2,
+            "end_date": "2026-11-30",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": null,
+            "start_date": "2026-11-01",
+            "updated_at": "2026-11-20T15:54:56.934282+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "deleted",
+        "json": {
+          "result": "deleted",
+          "schedule": {
+            "id": "dfee7dfe-35b3-4caf-b77a-548d9a9e75f4",
+            "source": "app",
+            "status": null,
+            "content": null,
+            "deleted": true,
+            "site_id": null,
+            "version": 2,
+            "end_date": "2026-11-30",
+            "legacy_id": null,
+            "resources": [],
+            "site_name": null,
+            "start_date": "2026-11-01",
+            "updated_at": "2026-11-20T15:54:56.996604+00:00",
+            "legacy_notes": []
+          }
+        }
+      },
+      "changed_tables": [
+        "schedule_requests",
+        "schedule_sync_rev",
+        "schedules"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13463
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13463
+    },
+    {
+      "fn": "pipeline_save",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "e1a36886-47b6-4853-b2c2-e80f59be8174",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】lw-pl",
+            "created_at": "2026-11-20T15:54:58.8993+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:58.8993+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "e1a36886-47b6-4853-b2c2-e80f59be8174",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.8993+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.8993+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "1deb92cc-8308-4df3-8ce0-56c81c71bf21",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.23611+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.23611+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.173793+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.173793+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "saved",
+        "json": {
+          "item": {
+            "id": "c1af16f9-4a8a-4348-90ea-b784e44d9b0e",
+            "note": null,
+            "stage": "lead",
+            "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+            "version": 1,
+            "site_name": "【試験】lw-pl",
+            "created_at": "2026-11-20T15:54:58.959796+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-20T15:54:58.959796+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": null,
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          },
+          "items": [
+            {
+              "id": "c1af16f9-4a8a-4348-90ea-b784e44d9b0e",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.959796+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.959796+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "e1a36886-47b6-4853-b2c2-e80f59be8174",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.8993+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.8993+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "1deb92cc-8308-4df3-8ce0-56c81c71bf21",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.23611+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.23611+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.173793+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.173793+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "saved",
+          "auto_assigned": false
+        }
+      },
+      "changed_tables": [
+        "site_pipeline_requests",
+        "site_pipeline"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13478
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13478
+    },
+    {
+      "fn": "pipeline_delete",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "deleted",
+        "json": {
+          "items": [
+            {
+              "id": "c1af16f9-4a8a-4348-90ea-b784e44d9b0e",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.959796+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.959796+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "e1a36886-47b6-4853-b2c2-e80f59be8174",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.8993+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.8993+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "1deb92cc-8308-4df3-8ce0-56c81c71bf21",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.23611+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.23611+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.173793+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.173793+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "714dfc84-f9a9-471b-b438-7e14f7cef01e",
+              "note": null,
+              "stage": "lead",
+              "site_id": null,
+              "version": 1,
+              "site_name": "【試験】LW-pipe",
+              "created_at": "2026-11-20T15:54:28.122065+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:28.122065+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "deleted"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "deleted",
+        "json": {
+          "items": [
+            {
+              "id": "c1af16f9-4a8a-4348-90ea-b784e44d9b0e",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.959796+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.959796+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "e1a36886-47b6-4853-b2c2-e80f59be8174",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl",
+              "created_at": "2026-11-20T15:54:58.8993+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:58.8993+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "1deb92cc-8308-4df3-8ce0-56c81c71bf21",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.23611+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.23611+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "4ff86c63-8662-42ee-9c62-28964844e99c",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】LW-site",
+              "created_at": "2026-11-20T15:54:49.173793+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:49.173793+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "9ee2b3e3-a608-4e19-84d2-840c24146157",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.124347+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.124347+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "2dbb1fc4-cc04-4721-a3a6-2122c56e0575",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-site",
+              "created_at": "2026-11-20T15:54:43.063532+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:43.063532+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "842df68c-a327-4cc7-aaef-639520beeb92",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-replay",
+              "created_at": "2026-11-20T15:54:34.574318+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.574318+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            },
+            {
+              "id": "3b2fdc70-7d44-4baf-b3b5-5a1fafefa56d",
+              "note": null,
+              "stage": "lead",
+              "site_id": "73d96cd8-5a85-4511-9e3f-c54cc46dfac7",
+              "version": 1,
+              "site_name": "【試験】lw-pl-c",
+              "created_at": "2026-11-20T15:54:34.565752+00:00",
+              "eval_boost": 0,
+              "owner_name": null,
+              "project_id": null,
+              "updated_at": "2026-11-20T15:54:34.565752+00:00",
+              "client_name": null,
+              "closed_date": null,
+              "estimate_id": null,
+              "onboard_date": null,
+              "project_name": null,
+              "actual_profit": 0,
+              "estimate_name": null,
+              "target_profit": 0,
+              "owner_worker_id": null
+            }
+          ],
+          "result": "deleted"
+        }
+      },
+      "changed_tables": [
+        "site_pipeline_requests",
+        "site_pipeline"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13494
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13494
+    },
+    {
+      "fn": "member_set_role",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "general",
+          "role": "foreman",
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "admin",
+          "role": "office",
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "schedule_sync_rev",
+        "tenant_memberships"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13509
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13509
+    },
+    {
+      "fn": "member_set_name",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "schedule_sync_rev"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13524
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13524
+    },
+    {
+      "fn": "member_reactivate",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "general",
+          "role": "worker",
+          "result": "ok",
+          "already_active": true
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "kind": "general",
+          "role": "worker",
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "schedule_sync_rev",
+        "tenant_memberships"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13548
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13548
+    },
+    {
+      "fn": "invite_revoke",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "invites"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "transactionid",
+          "blocked_by": [
+            13564
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13564
+    },
+    {
+      "fn": "site_library_rpc",
+      "ok": false,
+      "checks": {
+        "control_ok": true,
+        "lock_held": true,
+        "was_waiting_blocked_by_holder": true,
+        "denied_after_wait": false,
+        "no_change": false
+      },
+      "control": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "e33bd127-818c-4715-856a-a0ec20c93860",
+            "mime": "application/octet-stream",
+            "sha256": "b5a295ad8dc945d757be53963d498f02252d157b4f47a8243169baea186458c4",
+            "status": "pending",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:55:10.596208+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "aa185942-5a61-4599-a302-4ca18d977880",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/aa185942-5a61-4599-a302-4ca18d977880/e33bd127-818c-4715-856a-a0ec20c93860",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "lw-e33bd1.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": "2026-11-20T18:55:10.596208+00:00",
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "raced": {
+        "status": 200,
+        "result": "ok",
+        "json": {
+          "file": {
+            "id": "83262b4a-be88-4e57-a159-6fe8018075bd",
+            "mime": "application/octet-stream",
+            "sha256": "8ea55ccd9b1687391a2b109f638f7fe8c8f74a98d6fa24718c15ffafc3a17479",
+            "status": "pending",
+            "tenant_id": "ada650f0-13c3-4f7a-ae32-366c00950d37",
+            "created_at": "2026-11-20T15:55:10.654842+00:00",
+            "created_by": "eecd2f31-c836-4dba-beaf-d9d1872eaeb2",
+            "reaping_at": null,
+            "size_bytes": 1000,
+            "canceled_at": null,
+            "captured_on": null,
+            "document_id": "3793c7bd-84be-4539-bd00-99e8eac82046",
+            "object_path": "ada650f0-13c3-4f7a-ae32-366c00950d37/73d96cd8-5a85-4511-9e3f-c54cc46dfac7/3793c7bd-84be-4539-bd00-99e8eac82046/83262b4a-be88-4e57-a159-6fe8018075bd",
+            "reap_run_id": null,
+            "verified_at": null,
+            "base_version": 1,
+            "signed_until": null,
+            "original_name": "lw-83262b.jpg",
+            "reap_attempts": 0,
+            "reap_lease_id": null,
+            "reserved_until": "2026-11-20T18:55:10.654842+00:00",
+            "first_issued_at": null,
+            "reap_last_error": null,
+            "reap_fail_streak": 0,
+            "reap_last_result": null,
+            "reap_lease_until": null,
+            "reap_last_attempt_at": null,
+            "reap_next_attempt_at": null,
+            "reap_reappeared_count": 0
+          },
+          "result": "ok"
+        }
+      },
+      "changed_tables": [
+        "site_documents",
+        "site_file_versions"
+      ],
+      "blocked_sessions": [
+        {
+          "pid": 13229,
+          "wait": "advisory",
+          "blocked_by": [
+            13579
+          ],
+          "q": "WITH pgrst_source AS (SELECT pgrst_call.pgrst_scalar FROM (S"
+        }
+      ],
+      "holder_pid": 13579
+    }
+  ],
+  "restore_control": {
+    "status": 403,
+    "result": "forbidden",
+    "ok": false
+  },
+  "read_only_control": {
+    "download": {
+      "status": 200,
+      "result": "ok",
+      "ok": true
+    },
+    "prepare_blocked": {
+      "status": 403,
+      "result": "read_only",
+      "ok": true
+    }
+  },
+  "verdict": {
+    "pass": false,
+    "failed": [
+      "schedule_save",
+      "schedule_save (受付番号の鍵)",
+      "schedule_save (記録済み結果の再送)",
+      "pipeline_save (記録済み結果の再送)",
+      "member_set_role (降格)",
+      "site_library_rpc (降格・管理者限定文書の download)",
+      "site_library_rpc (降格・prepare 既存ファイル)",
+      "pipeline_save (関連現場の行待ち)",
+      "member_reactivate (名簿行の待ち)",
+      "member_set_name (別の値)",
+      "pipeline_save (現場名で補う分岐)",
+      "member_reactivate (office 対象・owner→office 降格)",
+      "site_library_rpc (待ち中に資料庫を無効化)",
+      "schedule_save (同期 rev 待ち中にセッション削除)",
+      "schedule_delete",
+      "pipeline_save",
+      "pipeline_delete",
+      "member_set_role",
+      "member_set_name",
+      "member_reactivate",
+      "invite_revoke",
+      "site_library_rpc"
+    ],
+    "not_waiting": [
+      "member_reactivate (名簿行の待ち)",
+      "member_reactivate (office 対象・owner→office 降格)"
+    ]
+  }
+}

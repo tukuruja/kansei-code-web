@@ -1,0 +1,6 @@
+REPLAY_EXIT=0
+tenants left: 0
+test users left: 0
+XT_EXIT=2
+tenants left: 0
+test users left: 0
