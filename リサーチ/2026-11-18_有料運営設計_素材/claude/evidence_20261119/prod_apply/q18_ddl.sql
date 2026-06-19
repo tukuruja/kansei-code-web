@@ -1,0 +1,1 @@
+select p.oid::regprocedure::text as fn, pg_get_functiondef(p.oid) as ddl from pg_proc p where p.pronamespace='public'::regnamespace and p.proname in ('app_receipt_expire','app_receipt_expire_one') order by 1;

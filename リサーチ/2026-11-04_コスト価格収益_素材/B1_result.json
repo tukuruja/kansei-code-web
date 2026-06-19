@@ -1,0 +1,2583 @@
+{
+ "meta": {
+  "date": "2026-11-04",
+  "fx": 157.8,
+  "Ns": [
+   1,
+   5,
+   10,
+   20,
+   50,
+   100
+  ],
+  "months_amort": 36,
+  "note": "単価=A2（公式・2026-11-04確認）。使用量・方針は全て仮定または推計。"
+ },
+ "scenarios": {
+  "悲観": {
+   "1": {
+    "N": 1,
+    "size": "Small",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 6312.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 420.8,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 1600.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 0.0,
+     "ヘルプデスク道具": 0.0,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 5000,
+     "保険(年額の月割)": 25000.0,
+     "税理士・会計の増分": 20000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 96.0
+    },
+    "fixed": 84992.23333333334,
+    "var": 96.0,
+    "recurring": 85088.23333333334,
+    "one_time_total": 179200,
+    "one_time_month": 4977.777777777777,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 182.96519999999998,
+    "per_co_recurring": 85088.23333333334,
+    "per_co_with_one": 90066.01111111112,
+    "per_co_all": 90248.97631111112,
+    "usage": {
+     "users": 15,
+     "searches": 300,
+     "geo_req": 600,
+     "route_req": 300,
+     "emails": 157.5,
+     "emails_day_peak": 14.318181818181818,
+     "db_gb": 0.126953125,
+     "sto_gb": 4.0,
+     "egr_gb": 7.32421875,
+     "edge": 90900,
+     "mau": 15,
+     "v_fdt_gb": 2.9296875,
+     "v_req": 22500,
+     "v_inv": 15000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.13959895833333336,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "5": {
+    "N": 5,
+    "size": "Small",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 6312.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 420.8,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 1600.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 5000,
+     "保険(年額の月割)": 25000.0,
+     "税理士・会計の増分": 20000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 1183.5,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 480.0
+    },
+    "fixed": 94775.83333333334,
+    "var": 1663.5,
+    "recurring": 96439.33333333334,
+    "one_time_total": 179200,
+    "one_time_month": 4977.777777777777,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 914.8259999999999,
+    "per_co_recurring": 19287.86666666667,
+    "per_co_with_one": 20283.422222222223,
+    "per_co_all": 20466.387422222226,
+    "usage": {
+     "users": 75,
+     "searches": 1500,
+     "geo_req": 3000,
+     "route_req": 1500,
+     "emails": 787.5,
+     "emails_day_peak": 71.5909090909091,
+     "db_gb": 0.439453125,
+     "sto_gb": 20.0,
+     "egr_gb": 36.62109375,
+     "edge": 454500,
+     "mau": 75,
+     "v_fdt_gb": 14.6484375,
+     "v_req": 112500,
+     "v_inv": 75000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 7.5,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.6979947916666668,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "10": {
+    "N": 10,
+    "size": "Small",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 6312.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 420.8,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 1600.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 5000,
+     "保険(年額の月割)": 25000.0,
+     "税理士・会計の増分": 20000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 4734.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 3156.0,
+     "サポートAI 問合せ分": 960.0
+    },
+    "fixed": 94775.83333333334,
+    "var": 8850.0,
+    "recurring": 103625.83333333334,
+    "one_time_total": 179200,
+    "one_time_month": 4977.777777777777,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 1829.6519999999998,
+    "per_co_recurring": 10362.583333333334,
+    "per_co_with_one": 10860.361111111113,
+    "per_co_all": 11043.326311111112,
+    "usage": {
+     "users": 150,
+     "searches": 3000,
+     "geo_req": 6000,
+     "route_req": 3000,
+     "emails": 1575.0,
+     "emails_day_peak": 143.1818181818182,
+     "db_gb": 0.830078125,
+     "sto_gb": 40.0,
+     "egr_gb": 73.2421875,
+     "edge": 909000,
+     "mau": 150,
+     "v_fdt_gb": 29.296875,
+     "v_req": 225000,
+     "v_inv": 150000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 30.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 1.3959895833333336,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "20": {
+    "N": 20,
+    "size": "Small",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 6312.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 420.8,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 1600.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 5000,
+     "保険(年額の月割)": 25000.0,
+     "税理士・会計の増分": 20000,
+     "Google Maps Geocoding": 1578.0,
+     "Google Maps Routes": 11835.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 3156.0,
+     "サポートAI 問合せ分": 1920.0
+    },
+    "fixed": 94775.83333333334,
+    "var": 18489.0,
+    "recurring": 113264.83333333334,
+    "one_time_total": 679200,
+    "one_time_month": 18866.666666666668,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 3659.3039999999996,
+    "per_co_recurring": 5663.241666666667,
+    "per_co_with_one": 6606.575,
+    "per_co_all": 6789.5402,
+    "usage": {
+     "users": 300,
+     "searches": 6000,
+     "geo_req": 12000,
+     "route_req": 6000,
+     "emails": 3150.0,
+     "emails_day_peak": 286.3636363636364,
+     "db_gb": 1.611328125,
+     "sto_gb": 80.0,
+     "egr_gb": 146.484375,
+     "edge": 1818000,
+     "mau": 300,
+     "v_fdt_gb": 58.59375,
+     "v_req": 450000,
+     "v_inv": 300000
+    },
+    "metered_usd": {
+     "maps_geo": 10.0,
+     "maps_route": 75.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 2.791979166666667,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "50": {
+    "N": 50,
+    "size": "Medium",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 6312.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 7890.000000000001,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 420.8,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 1600.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 5000,
+     "保険(年額の月割)": 37500.0,
+     "税理士・会計の増分": 20000,
+     "Google Maps Geocoding": 15780.000000000002,
+     "Google Maps Routes": 33138.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 336.11400000000003,
+     "Supabase 通信量超過": 1650.4277343750002,
+     "Supabase Edge超過": 803.202,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 3156.0,
+     "サポートAI 問合せ分": 4800.0
+    },
+    "fixed": 114376.83333333334,
+    "var": 59663.743734375,
+    "recurring": 174040.57706770833,
+    "one_time_total": 679200,
+    "one_time_month": 18866.666666666668,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 9148.259999999998,
+    "per_co_recurring": 3480.811541354167,
+    "per_co_with_one": 3858.1448746875,
+    "per_co_all": 4041.1100746875,
+    "usage": {
+     "users": 750,
+     "searches": 15000,
+     "geo_req": 30000,
+     "route_req": 15000,
+     "emails": 7875.0,
+     "emails_day_peak": 715.9090909090909,
+     "db_gb": 3.955078125,
+     "sto_gb": 200.0,
+     "egr_gb": 366.2109375,
+     "edge": 4545000,
+     "mau": 750,
+     "v_fdt_gb": 146.484375,
+     "v_req": 1125000,
+     "v_inv": 750000
+    },
+    "metered_usd": {
+     "maps_geo": 100.0,
+     "maps_route": 210.0,
+     "sb_db": 0.0,
+     "sb_sto": 2.13,
+     "sb_egr": 10.458984375,
+     "sb_edge": 5.09,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 7.304947916666667,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "100": {
+    "N": 100,
+    "size": "Medium",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 6312.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 7890.000000000001,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 420.8,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 1600.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 5000,
+     "保険(年額の月割)": 62500.0,
+     "税理士・会計の増分": 20000,
+     "Google Maps Geocoding": 39450.0,
+     "Google Maps Routes": 68643.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 1008.342,
+     "Supabase 通信量超過": 6851.355468750001,
+     "Supabase Edge超過": 2237.6040000000003,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 3156.0,
+     "サポートAI 問合せ分": 9600.0
+    },
+    "fixed": 139376.83333333334,
+    "var": 130946.30146875,
+    "recurring": 270323.13480208337,
+    "one_time_total": 679200,
+    "one_time_month": 18866.666666666668,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 18296.519999999997,
+    "per_co_recurring": 2703.2313480208336,
+    "per_co_with_one": 2891.8980146875006,
+    "per_co_all": 3074.8632146875007,
+    "usage": {
+     "users": 1500,
+     "searches": 30000,
+     "geo_req": 60000,
+     "route_req": 30000,
+     "emails": 15750.0,
+     "emails_day_peak": 1431.8181818181818,
+     "db_gb": 7.861328125,
+     "sto_gb": 400.0,
+     "egr_gb": 732.421875,
+     "edge": 9090000,
+     "mau": 1500,
+     "v_fdt_gb": 292.96875,
+     "v_req": 2250000,
+     "v_inv": 1500000
+    },
+    "metered_usd": {
+     "maps_geo": 250.0,
+     "maps_route": 435.0,
+     "sb_db": 0.0,
+     "sb_sto": 6.39,
+     "sb_egr": 43.41796875,
+     "sb_edge": 14.18,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 17.20989583333333,
+     "vercel_usage_billed": 0.0
+    }
+   }
+  },
+  "基本": {
+   "1": {
+    "N": 1,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 800.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 0.0,
+     "ヘルプデスク道具": 0.0,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 2000,
+     "保険(年額の月割)": 10000.0,
+     "税理士・会計の増分": 8000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 24.0
+    },
+    "fixed": 34256.833333333336,
+    "var": 24.0,
+    "recurring": 34280.833333333336,
+    "one_time_total": 129200,
+    "one_time_month": 3588.8888888888887,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 182.96519999999998,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "usage": {
+     "users": 8,
+     "searches": 100,
+     "geo_req": 200,
+     "route_req": 100,
+     "emails": 34.0,
+     "emails_day_peak": 3.090909090909091,
+     "db_gb": 0.078125,
+     "sto_gb": 1.0,
+     "egr_gb": 1.171875,
+     "edge": 12300,
+     "mau": 8,
+     "v_fdt_gb": 0.390625,
+     "v_req": 2400,
+     "v_inv": 1600
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.014890555555555556,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "5": {
+    "N": 5,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 800.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 0.0,
+     "ヘルプデスク道具": 0.0,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 2000,
+     "保険(年額の月割)": 10000.0,
+     "税理士・会計の増分": 8000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 120.0
+    },
+    "fixed": 34256.833333333336,
+    "var": 120.0,
+    "recurring": 34376.833333333336,
+    "one_time_total": 129200,
+    "one_time_month": 3588.8888888888887,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 914.8259999999999,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "usage": {
+     "users": 40,
+     "searches": 500,
+     "geo_req": 1000,
+     "route_req": 500,
+     "emails": 170.0,
+     "emails_day_peak": 15.454545454545455,
+     "db_gb": 0.1953125,
+     "sto_gb": 5.0,
+     "egr_gb": 5.859375,
+     "edge": 61500,
+     "mau": 40,
+     "v_fdt_gb": 1.953125,
+     "v_req": 12000,
+     "v_inv": 8000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.07445277777777777,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "10": {
+    "N": 10,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 800.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 2000,
+     "保険(年額の月割)": 10000.0,
+     "税理士・会計の増分": 8000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 240.0
+    },
+    "fixed": 44040.433333333334,
+    "var": 240.0,
+    "recurring": 44280.433333333334,
+    "one_time_total": 129200,
+    "one_time_month": 3588.8888888888887,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 1829.6519999999998,
+    "per_co_recurring": 4428.043333333333,
+    "per_co_with_one": 4786.932222222223,
+    "per_co_all": 4969.897422222222,
+    "usage": {
+     "users": 80,
+     "searches": 1000,
+     "geo_req": 2000,
+     "route_req": 1000,
+     "emails": 340.0,
+     "emails_day_peak": 30.90909090909091,
+     "db_gb": 0.341796875,
+     "sto_gb": 10.0,
+     "egr_gb": 11.71875,
+     "edge": 123000,
+     "mau": 80,
+     "v_fdt_gb": 3.90625,
+     "v_req": 24000,
+     "v_inv": 16000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.14890555555555554,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "20": {
+    "N": 20,
+    "size": "Small",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 800.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 2000,
+     "保険(年額の月割)": 10000.0,
+     "税理士・会計の増分": 8000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 2367.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 480.0
+    },
+    "fixed": 60609.433333333334,
+    "var": 2847.0,
+    "recurring": 63456.433333333334,
+    "one_time_total": 129200,
+    "one_time_month": 3588.8888888888887,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 3659.3039999999996,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 3352.266111111111,
+    "per_co_all": 3535.2313111111116,
+    "usage": {
+     "users": 160,
+     "searches": 2000,
+     "geo_req": 4000,
+     "route_req": 2000,
+     "emails": 680.0,
+     "emails_day_peak": 61.81818181818182,
+     "db_gb": 0.634765625,
+     "sto_gb": 20.0,
+     "egr_gb": 23.4375,
+     "edge": 246000,
+     "mau": 160,
+     "v_fdt_gb": 7.8125,
+     "v_req": 48000,
+     "v_inv": 32000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 15.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.2978111111111111,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "50": {
+    "N": 50,
+    "size": "Small",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 800.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 2000,
+     "保険(年額の月割)": 15000.0,
+     "税理士・会計の増分": 8000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 9468.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 3156.0,
+     "サポートAI 問合せ分": 1200.0
+    },
+    "fixed": 65609.43333333333,
+    "var": 13824.0,
+    "recurring": 79433.43333333333,
+    "one_time_total": 129200,
+    "one_time_month": 3588.8888888888887,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 9148.259999999998,
+    "per_co_recurring": 1588.6686666666667,
+    "per_co_with_one": 1660.4464444444445,
+    "per_co_all": 1843.4116444444444,
+    "usage": {
+     "users": 400,
+     "searches": 5000,
+     "geo_req": 10000,
+     "route_req": 5000,
+     "emails": 1700.0,
+     "emails_day_peak": 154.54545454545453,
+     "db_gb": 1.513671875,
+     "sto_gb": 50.0,
+     "egr_gb": 58.59375,
+     "edge": 615000,
+     "mau": 400,
+     "v_fdt_gb": 19.53125,
+     "v_req": 120000,
+     "v_inv": 80000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 60.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.7445277777777779,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "100": {
+    "N": 100,
+    "size": "Medium",
+    "pitr": true,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 7890.000000000001,
+     "Supabase PITR 7日": 15780.000000000002,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 800.0,
+     "天気API Open-Meteo 商用": 4576.200000000001,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 2000,
+     "保険(年額の月割)": 25000.0,
+     "税理士・会計の増分": 8000,
+     "Google Maps Geocoding": 7890.000000000001,
+     "Google Maps Routes": 21303.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 3156.0,
+     "サポートAI 問合せ分": 2400.0
+    },
+    "fixed": 82710.43333333333,
+    "var": 34749.0,
+    "recurring": 117459.43333333333,
+    "one_time_total": 129200,
+    "one_time_month": 3588.8888888888887,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 18296.519999999997,
+    "per_co_recurring": 1174.5943333333335,
+    "per_co_with_one": 1210.4832222222221,
+    "per_co_all": 1393.4484222222222,
+    "usage": {
+     "users": 800,
+     "searches": 10000,
+     "geo_req": 20000,
+     "route_req": 10000,
+     "emails": 3400.0,
+     "emails_day_peak": 309.09090909090907,
+     "db_gb": 2.978515625,
+     "sto_gb": 100.0,
+     "egr_gb": 117.1875,
+     "edge": 1230000,
+     "mau": 800,
+     "v_fdt_gb": 39.0625,
+     "v_req": 240000,
+     "v_inv": 160000
+    },
+    "metered_usd": {
+     "maps_geo": 50.0,
+     "maps_route": 135.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 1.4890555555555558,
+     "vercel_usage_billed": 0.0
+    }
+   }
+  },
+  "楽観": {
+   "1": {
+    "N": 1,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 0.0,
+     "天気API Open-Meteo 商用": 0.0,
+     "稼働・エラー監視": 0.0,
+     "ヘルプデスク道具": 0.0,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 1000,
+     "保険(年額の月割)": 4166.666666666667,
+     "税理士・会計の増分": 3000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 6.0
+    },
+    "fixed": 17047.3,
+    "var": 6.0,
+    "recurring": 17053.3,
+    "one_time_total": 50000,
+    "one_time_month": 1388.888888888889,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 182.96519999999998,
+    "per_co_recurring": 17053.3,
+    "per_co_with_one": 18442.18888888889,
+    "per_co_all": 18625.15408888889,
+    "usage": {
+     "users": 5,
+     "searches": 30,
+     "geo_req": 60,
+     "route_req": 30,
+     "emails": 10.5,
+     "emails_day_peak": 0.9545454545454546,
+     "db_gb": 0.05859375,
+     "sto_gb": 0.3,
+     "egr_gb": 0.244140625,
+     "edge": 2590,
+     "mau": 5,
+     "v_fdt_gb": 0.09765625,
+     "v_req": 500,
+     "v_inv": 250
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.0023266493055555553,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "5": {
+    "N": 5,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 0.0,
+     "天気API Open-Meteo 商用": 0.0,
+     "稼働・エラー監視": 0.0,
+     "ヘルプデスク道具": 0.0,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 1000,
+     "保険(年額の月割)": 4166.666666666667,
+     "税理士・会計の増分": 3000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 30.0
+    },
+    "fixed": 17047.3,
+    "var": 30.0,
+    "recurring": 17077.3,
+    "one_time_total": 50000,
+    "one_time_month": 1388.888888888889,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 914.8259999999999,
+    "per_co_recurring": 3415.46,
+    "per_co_with_one": 3693.237777777778,
+    "per_co_all": 3876.202977777778,
+    "usage": {
+     "users": 25,
+     "searches": 150,
+     "geo_req": 300,
+     "route_req": 150,
+     "emails": 52.5,
+     "emails_day_peak": 4.7727272727272725,
+     "db_gb": 0.09765625,
+     "sto_gb": 1.5,
+     "egr_gb": 1.220703125,
+     "edge": 12950,
+     "mau": 25,
+     "v_fdt_gb": 0.48828125,
+     "v_req": 2500,
+     "v_inv": 1250
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.01163324652777778,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "10": {
+    "N": 10,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 0.0,
+     "天気API Open-Meteo 商用": 0.0,
+     "稼働・エラー監視": 0.0,
+     "ヘルプデスク道具": 0.0,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 1000,
+     "保険(年額の月割)": 4166.666666666667,
+     "税理士・会計の増分": 3000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 60.0
+    },
+    "fixed": 17047.3,
+    "var": 60.0,
+    "recurring": 17107.3,
+    "one_time_total": 50000,
+    "one_time_month": 1388.888888888889,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 1829.6519999999998,
+    "per_co_recurring": 1710.73,
+    "per_co_with_one": 1849.618888888889,
+    "per_co_all": 2032.5840888888888,
+    "usage": {
+     "users": 50,
+     "searches": 300,
+     "geo_req": 600,
+     "route_req": 300,
+     "emails": 105.0,
+     "emails_day_peak": 9.545454545454545,
+     "db_gb": 0.146484375,
+     "sto_gb": 3.0,
+     "egr_gb": 2.44140625,
+     "edge": 25900,
+     "mau": 50,
+     "v_fdt_gb": 0.9765625,
+     "v_req": 5000,
+     "v_inv": 2500
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.02326649305555556,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "20": {
+    "N": 20,
+    "size": "Micro",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 0.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 0.0,
+     "天気API Open-Meteo 商用": 0.0,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 1000,
+     "保険(年額の月割)": 4166.666666666667,
+     "税理士・会計の増分": 3000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 120.0
+    },
+    "fixed": 26830.9,
+    "var": 120.0,
+    "recurring": 26950.9,
+    "one_time_total": 50000,
+    "one_time_month": 1388.888888888889,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 3659.3039999999996,
+    "per_co_recurring": 1347.545,
+    "per_co_with_one": 1416.9894444444446,
+    "per_co_all": 1599.9546444444445,
+    "usage": {
+     "users": 100,
+     "searches": 600,
+     "geo_req": 1200,
+     "route_req": 600,
+     "emails": 210.0,
+     "emails_day_peak": 19.09090909090909,
+     "db_gb": 0.244140625,
+     "sto_gb": 6.0,
+     "egr_gb": 4.8828125,
+     "edge": 51800,
+     "mau": 100,
+     "v_fdt_gb": 1.953125,
+     "v_req": 10000,
+     "v_inv": 5000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.04653298611111112,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "50": {
+    "N": 50,
+    "size": "Small",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 0.0,
+     "天気API Open-Meteo 商用": 0.0,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 1000,
+     "保険(年額の月割)": 6250.0,
+     "税理士・会計の増分": 3000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 300.0
+    },
+    "fixed": 29703.233333333334,
+    "var": 300.0,
+    "recurring": 30003.233333333334,
+    "one_time_total": 50000,
+    "one_time_month": 1388.888888888889,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 9148.259999999998,
+    "per_co_recurring": 600.0646666666667,
+    "per_co_with_one": 627.8424444444445,
+    "per_co_all": 810.8076444444445,
+    "usage": {
+     "users": 250,
+     "searches": 1500,
+     "geo_req": 3000,
+     "route_req": 1500,
+     "emails": 525.0,
+     "emails_day_peak": 47.72727272727273,
+     "db_gb": 0.537109375,
+     "sto_gb": 15.0,
+     "egr_gb": 12.20703125,
+     "edge": 129500,
+     "mau": 250,
+     "v_fdt_gb": 4.8828125,
+     "v_req": 25000,
+     "v_inv": 12500
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.1163324652777778,
+     "vercel_usage_billed": 0.0
+    }
+   },
+   "100": {
+    "N": 100,
+    "size": "Small",
+    "pitr": false,
+    "lines": {
+     "Vercel Pro 基本料(席)": 3156.0,
+     "Supabase Pro 基本料": 3945.0000000000005,
+     "Supabase コンピュート差額": 789.0,
+     "Supabase PITR 7日": 0.0,
+     "ドメイン(月割)": 210.4,
+     "Apple Developer(月割)": 1301.8500000000001,
+     "Google Play 登録(36か月割)": 109.58333333333334,
+     "問合せ用メールボックス": 0.0,
+     "天気API Open-Meteo 商用": 0.0,
+     "稼働・エラー監視": 6154.200000000001,
+     "ヘルプデスク道具": 3629.4,
+     "外部バックアップ保管": 157.8,
+     "サポートAI 運用(固定)": 1000,
+     "保険(年額の月割)": 10416.666666666666,
+     "税理士・会計の増分": 3000,
+     "Google Maps Geocoding": 0.0,
+     "Google Maps Routes": 0.0,
+     "Supabase DB超過": 0.0,
+     "Supabase Storage超過": 0.0,
+     "Supabase 通信量超過": 0.0,
+     "Supabase Edge超過": 0.0,
+     "Supabase MAU超過": 0.0,
+     "Vercel 従量(クレジット超過)": 0.0,
+     "メール送信 Resend": 0.0,
+     "サポートAI 問合せ分": 600.0
+    },
+    "fixed": 33869.9,
+    "var": 600.0,
+    "recurring": 34469.9,
+    "one_time_total": 50000,
+    "one_time_month": 1388.888888888889,
+    "pay_per_co": 182.96519999999998,
+    "pay_total": 18296.519999999997,
+    "per_co_recurring": 344.699,
+    "per_co_with_one": 358.5878888888889,
+    "per_co_all": 541.5530888888889,
+    "usage": {
+     "users": 500,
+     "searches": 3000,
+     "geo_req": 6000,
+     "route_req": 3000,
+     "emails": 1050.0,
+     "emails_day_peak": 95.45454545454545,
+     "db_gb": 1.025390625,
+     "sto_gb": 30.0,
+     "egr_gb": 24.4140625,
+     "edge": 259000,
+     "mau": 500,
+     "v_fdt_gb": 9.765625,
+     "v_req": 50000,
+     "v_inv": 25000
+    },
+    "metered_usd": {
+     "maps_geo": 0.0,
+     "maps_route": 0.0,
+     "sb_db": 0.0,
+     "sb_sto": 0.0,
+     "sb_egr": 0.0,
+     "sb_edge": 0.0,
+     "sb_mau": 0.0,
+     "vercel_usage_gross": 0.2326649305555556,
+     "vercel_usage_billed": 0.0
+    }
+   }
+  }
+ },
+ "sensitivity": {
+  "基本（そのまま）": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34376.833333333336,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 44280.433333333334,
+    "per_co_recurring": 4428.043333333333,
+    "per_co_with_one": 4786.932222222223,
+    "per_co_all": 4969.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 63456.433333333334,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 3352.266111111111,
+    "per_co_all": 3535.2313111111116,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 79433.43333333333,
+    "per_co_recurring": 1588.6686666666667,
+    "per_co_with_one": 1660.4464444444445,
+    "per_co_all": 1843.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 117459.43333333333,
+    "per_co_recurring": 1174.5943333333335,
+    "per_co_with_one": 1210.4832222222221,
+    "per_co_all": 1393.4484222222222,
+    "maps": 29193.0
+   }
+  },
+  "Maps 利用 2倍": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34376.833333333336,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 46647.433333333334,
+    "per_co_recurring": 4664.743333333334,
+    "per_co_with_one": 5023.6322222222225,
+    "per_co_all": 5206.597422222223,
+    "maps": 2367.0
+   },
+   "20": {
+    "recurring": 68190.43333333333,
+    "per_co_recurring": 3409.5216666666665,
+    "per_co_with_one": 3588.9661111111113,
+    "per_co_all": 3771.9313111111114,
+    "maps": 7101.000000000001
+   },
+   "50": {
+    "recurring": 99158.43333333333,
+    "per_co_recurring": 1983.1686666666667,
+    "per_co_with_one": 2054.9464444444443,
+    "per_co_all": 2237.9116444444444,
+    "maps": 29193.0
+   },
+   "100": {
+    "recurring": 156909.43333333335,
+    "per_co_recurring": 1569.0943333333335,
+    "per_co_with_one": 1604.9832222222221,
+    "per_co_all": 1787.9484222222222,
+    "maps": 68643.0
+   }
+  },
+  "Maps 利用 5倍": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 37927.333333333336,
+    "per_co_recurring": 7585.466666666667,
+    "per_co_with_one": 8303.244444444445,
+    "per_co_all": 8486.209644444445,
+    "maps": 3550.5000000000005
+   },
+   "10": {
+    "recurring": 53748.433333333334,
+    "per_co_recurring": 5374.843333333333,
+    "per_co_with_one": 5733.732222222223,
+    "per_co_all": 5916.6974222222225,
+    "maps": 9468.0
+   },
+   "20": {
+    "recurring": 90282.43333333333,
+    "per_co_recurring": 4514.121666666667,
+    "per_co_with_one": 4693.566111111111,
+    "per_co_all": 4876.531311111112,
+    "maps": 29193.0
+   },
+   "50": {
+    "recurring": 158333.43333333335,
+    "per_co_recurring": 3166.668666666667,
+    "per_co_with_one": 3238.4464444444443,
+    "per_co_all": 3421.411644444445,
+    "maps": 88368.00000000001
+   },
+   "100": {
+    "recurring": 275259.43333333335,
+    "per_co_recurring": 2752.5943333333335,
+    "per_co_with_one": 2788.483222222222,
+    "per_co_all": 2971.4484222222222,
+    "maps": 186993.0
+   }
+  },
+  "Maps 5倍 かつ Routes を Pro 課金": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34376.833333333336,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 44280.433333333334,
+    "per_co_recurring": 4428.043333333333,
+    "per_co_with_one": 4786.932222222223,
+    "per_co_all": 4969.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 76869.43333333333,
+    "per_co_recurring": 3843.471666666667,
+    "per_co_with_one": 4022.916111111111,
+    "per_co_all": 4205.881311111111,
+    "maps": 15780.000000000002
+   },
+   "50": {
+    "recurring": 133085.43333333335,
+    "per_co_recurring": 2661.708666666667,
+    "per_co_with_one": 2733.4864444444447,
+    "per_co_all": 2916.451644444445,
+    "maps": 63120.00000000001
+   },
+   "100": {
+    "recurring": 230286.43333333335,
+    "per_co_recurring": 2302.8643333333334,
+    "per_co_with_one": 2338.753222222222,
+    "per_co_all": 2521.718422222222,
+    "maps": 142020.0
+   }
+  },
+  "Maps 会社1日10回の上限（月300回）": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 35560.333333333336,
+    "per_co_recurring": 7112.0666666666675,
+    "per_co_with_one": 7829.844444444445,
+    "per_co_all": 8012.809644444445,
+    "maps": 1183.5
+   },
+   "10": {
+    "recurring": 49014.433333333334,
+    "per_co_recurring": 4901.443333333334,
+    "per_co_with_one": 5260.332222222222,
+    "per_co_all": 5443.297422222223,
+    "maps": 4734.0
+   },
+   "20": {
+    "recurring": 74502.43333333333,
+    "per_co_recurring": 3725.121666666667,
+    "per_co_with_one": 3904.5661111111112,
+    "per_co_all": 4087.5313111111113,
+    "maps": 13413.0
+   },
+   "50": {
+    "recurring": 118883.43333333333,
+    "per_co_recurring": 2377.6686666666665,
+    "per_co_with_one": 2449.4464444444443,
+    "per_co_all": 2632.411644444445,
+    "maps": 48918.0
+   },
+   "100": {
+    "recurring": 196359.43333333335,
+    "per_co_recurring": 1963.5943333333335,
+    "per_co_with_one": 1999.4832222222221,
+    "per_co_all": 2182.4484222222222,
+    "maps": 108093.0
+   }
+  },
+  "Maps 上限いっぱい（会社1日30回=月900回）": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 42661.333333333336,
+    "per_co_recurring": 8532.266666666666,
+    "per_co_with_one": 9250.044444444446,
+    "per_co_all": 9433.009644444446,
+    "maps": 8284.5
+   },
+   "10": {
+    "recurring": 69528.43333333333,
+    "per_co_recurring": 6952.843333333333,
+    "per_co_with_one": 7311.732222222223,
+    "per_co_all": 7494.6974222222225,
+    "maps": 25248.0
+   },
+   "20": {
+    "recurring": 121842.43333333333,
+    "per_co_recurring": 6092.121666666667,
+    "per_co_with_one": 6271.566111111111,
+    "per_co_all": 6454.531311111112,
+    "maps": 60753.0
+   },
+   "50": {
+    "recurring": 237233.43333333335,
+    "per_co_recurring": 4744.668666666667,
+    "per_co_with_one": 4816.446444444445,
+    "per_co_all": 4999.411644444444,
+    "maps": 167268.00000000003
+   },
+   "100": {
+    "recurring": 422013.4333333334,
+    "per_co_recurring": 4220.134333333334,
+    "per_co_with_one": 4256.023222222223,
+    "per_co_all": 4438.988422222223,
+    "maps": 333747.00000000006
+   }
+  },
+  "DB 容量 5倍": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34376.833333333336,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 44280.433333333334,
+    "per_co_recurring": 4428.043333333333,
+    "per_co_with_one": 4786.932222222223,
+    "per_co_all": 4969.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 63456.433333333334,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 3352.266111111111,
+    "per_co_all": 3535.2313111111116,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 79937.60433333334,
+    "per_co_recurring": 1598.7520866666666,
+    "per_co_with_one": 1670.5298644444445,
+    "per_co_all": 1853.4950644444443,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 118935.99289778646,
+    "per_co_recurring": 1189.3599289778647,
+    "per_co_with_one": 1225.2488178667536,
+    "per_co_all": 1408.2140178667535,
+    "maps": 29193.0
+   }
+  },
+  "DB・写真 5倍＋通信量 5倍": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34376.833333333336,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 44280.433333333334,
+    "per_co_recurring": 4428.043333333333,
+    "per_co_with_one": 4786.932222222223,
+    "per_co_all": 4969.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 63456.433333333334,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 3352.266111111111,
+    "per_co_all": 3535.2313111111116,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 80547.84652083334,
+    "per_co_recurring": 1610.9569304166666,
+    "per_co_with_one": 1682.7347081944445,
+    "per_co_all": 1865.6999081944443,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 123706.97727278646,
+    "per_co_recurring": 1237.0697727278646,
+    "per_co_with_one": 1272.9586616167535,
+    "per_co_all": 1455.9238616167536,
+    "maps": 29193.0
+   }
+  },
+  "Vercel 席 2": {
+   "1": {
+    "recurring": 37436.833333333336,
+    "per_co_recurring": 37436.833333333336,
+    "per_co_with_one": 41025.722222222226,
+    "per_co_all": 41208.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 37532.833333333336,
+    "per_co_recurring": 7506.5666666666675,
+    "per_co_with_one": 8224.344444444445,
+    "per_co_all": 8407.309644444445,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 47436.433333333334,
+    "per_co_recurring": 4743.643333333333,
+    "per_co_with_one": 5102.532222222222,
+    "per_co_all": 5285.497422222223,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 66612.43333333333,
+    "per_co_recurring": 3330.621666666667,
+    "per_co_with_one": 3510.0661111111112,
+    "per_co_all": 3693.0313111111113,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 82589.43333333333,
+    "per_co_recurring": 1651.7886666666666,
+    "per_co_with_one": 1723.5664444444444,
+    "per_co_all": 1906.5316444444443,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 120615.43333333333,
+    "per_co_recurring": 1206.1543333333334,
+    "per_co_with_one": 1242.0432222222223,
+    "per_co_all": 1425.0084222222222,
+    "maps": 29193.0
+   }
+  },
+  "Vercel 席 3": {
+   "1": {
+    "recurring": 40592.833333333336,
+    "per_co_recurring": 40592.833333333336,
+    "per_co_with_one": 44181.722222222226,
+    "per_co_all": 44364.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 40688.833333333336,
+    "per_co_recurring": 8137.766666666667,
+    "per_co_with_one": 8855.544444444446,
+    "per_co_all": 9038.509644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 50592.433333333334,
+    "per_co_recurring": 5059.243333333334,
+    "per_co_with_one": 5418.1322222222225,
+    "per_co_all": 5601.097422222223,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 69768.43333333333,
+    "per_co_recurring": 3488.4216666666666,
+    "per_co_with_one": 3667.8661111111114,
+    "per_co_all": 3850.8313111111115,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 85745.43333333333,
+    "per_co_recurring": 1714.9086666666667,
+    "per_co_with_one": 1786.6864444444445,
+    "per_co_all": 1969.6516444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 123771.43333333333,
+    "per_co_recurring": 1237.7143333333333,
+    "per_co_with_one": 1273.6032222222223,
+    "per_co_all": 1456.5684222222221,
+    "maps": 29193.0
+   }
+  },
+  "Supabase を常に Small": {
+   "1": {
+    "recurring": 35069.833333333336,
+    "per_co_recurring": 35069.833333333336,
+    "per_co_with_one": 38658.722222222226,
+    "per_co_all": 38841.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 35165.833333333336,
+    "per_co_recurring": 7033.166666666667,
+    "per_co_with_one": 7750.944444444445,
+    "per_co_all": 7933.909644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 45069.433333333334,
+    "per_co_recurring": 4506.943333333334,
+    "per_co_with_one": 4865.832222222222,
+    "per_co_all": 5048.797422222223,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 63456.433333333334,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 3352.266111111111,
+    "per_co_all": 3535.2313111111116,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 79433.43333333333,
+    "per_co_recurring": 1588.6686666666667,
+    "per_co_with_one": 1660.4464444444445,
+    "per_co_all": 1843.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 110358.43333333333,
+    "per_co_recurring": 1103.5843333333332,
+    "per_co_with_one": 1139.4732222222221,
+    "per_co_all": 1322.4384222222222,
+    "maps": 29193.0
+   }
+  },
+  "Supabase を常に Medium": {
+   "1": {
+    "recurring": 42170.833333333336,
+    "per_co_recurring": 42170.833333333336,
+    "per_co_with_one": 45759.722222222226,
+    "per_co_all": 45942.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 42266.833333333336,
+    "per_co_recurring": 8453.366666666667,
+    "per_co_with_one": 9171.144444444446,
+    "per_co_all": 9354.109644444445,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 52170.433333333334,
+    "per_co_recurring": 5217.043333333333,
+    "per_co_with_one": 5575.932222222223,
+    "per_co_all": 5758.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 70557.43333333333,
+    "per_co_recurring": 3527.871666666667,
+    "per_co_with_one": 3707.3161111111112,
+    "per_co_all": 3890.2813111111113,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 86534.43333333333,
+    "per_co_recurring": 1730.6886666666667,
+    "per_co_with_one": 1802.4664444444445,
+    "per_co_all": 1985.4316444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 117459.43333333333,
+    "per_co_recurring": 1174.5943333333335,
+    "per_co_with_one": 1210.4832222222221,
+    "per_co_all": 1393.4484222222222,
+    "maps": 29193.0
+   }
+  },
+  "PITR を最初から（Small）": {
+   "1": {
+    "recurring": 50849.833333333336,
+    "per_co_recurring": 50849.833333333336,
+    "per_co_with_one": 54438.722222222226,
+    "per_co_all": 54621.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 50945.833333333336,
+    "per_co_recurring": 10189.166666666668,
+    "per_co_with_one": 10906.944444444445,
+    "per_co_all": 11089.909644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 60849.433333333334,
+    "per_co_recurring": 6084.943333333334,
+    "per_co_with_one": 6443.832222222222,
+    "per_co_all": 6626.797422222223,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 63456.433333333334,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 3352.266111111111,
+    "per_co_all": 3535.2313111111116,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 79433.43333333333,
+    "per_co_recurring": 1588.6686666666667,
+    "per_co_with_one": 1660.4464444444445,
+    "per_co_all": 1843.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 117459.43333333333,
+    "per_co_recurring": 1174.5943333333335,
+    "per_co_with_one": 1210.4832222222221,
+    "per_co_all": 1393.4484222222222,
+    "maps": 29193.0
+   }
+  },
+  "保険 年5万円": {
+   "1": {
+    "recurring": 28447.5,
+    "per_co_recurring": 28447.5,
+    "per_co_with_one": 32036.38888888889,
+    "per_co_all": 32219.35408888889,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 28543.5,
+    "per_co_recurring": 5708.7,
+    "per_co_with_one": 6426.477777777778,
+    "per_co_all": 6609.442977777779,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 38447.100000000006,
+    "per_co_recurring": 3844.7100000000005,
+    "per_co_with_one": 4203.59888888889,
+    "per_co_all": 4386.56408888889,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 57623.100000000006,
+    "per_co_recurring": 2881.155,
+    "per_co_with_one": 3060.599444444445,
+    "per_co_all": 3243.5646444444446,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 70683.43333333333,
+    "per_co_recurring": 1413.6686666666667,
+    "per_co_with_one": 1485.4464444444445,
+    "per_co_all": 1668.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 102876.1,
+    "per_co_recurring": 1028.761,
+    "per_co_with_one": 1064.6498888888889,
+    "per_co_all": 1247.615088888889,
+    "maps": 29193.0
+   }
+  },
+  "保険 年30万円": {
+   "1": {
+    "recurring": 49280.833333333336,
+    "per_co_recurring": 49280.833333333336,
+    "per_co_with_one": 52869.722222222226,
+    "per_co_all": 53052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 49376.833333333336,
+    "per_co_recurring": 9875.366666666667,
+    "per_co_with_one": 10593.144444444446,
+    "per_co_all": 10776.109644444445,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 59280.433333333334,
+    "per_co_recurring": 5928.043333333333,
+    "per_co_with_one": 6286.932222222223,
+    "per_co_all": 6469.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 78456.43333333333,
+    "per_co_recurring": 3922.8216666666667,
+    "per_co_with_one": 4102.266111111111,
+    "per_co_all": 4285.231311111112,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 101933.43333333333,
+    "per_co_recurring": 2038.6686666666667,
+    "per_co_with_one": 2110.4464444444443,
+    "per_co_all": 2293.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 154959.43333333335,
+    "per_co_recurring": 1549.5943333333335,
+    "per_co_with_one": 1585.4832222222221,
+    "per_co_all": 1768.4484222222222,
+    "maps": 29193.0
+   }
+  },
+  "税理士増分 月2万円": {
+   "1": {
+    "recurring": 46280.833333333336,
+    "per_co_recurring": 46280.833333333336,
+    "per_co_with_one": 49869.722222222226,
+    "per_co_all": 50052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 46376.833333333336,
+    "per_co_recurring": 9275.366666666667,
+    "per_co_with_one": 9993.144444444446,
+    "per_co_all": 10176.109644444445,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 56280.433333333334,
+    "per_co_recurring": 5628.043333333333,
+    "per_co_with_one": 5986.932222222223,
+    "per_co_all": 6169.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 75456.43333333333,
+    "per_co_recurring": 3772.8216666666667,
+    "per_co_with_one": 3952.266111111111,
+    "per_co_all": 4135.231311111112,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 91433.43333333333,
+    "per_co_recurring": 1828.6686666666667,
+    "per_co_with_one": 1900.4464444444445,
+    "per_co_all": 2083.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 129459.43333333333,
+    "per_co_recurring": 1294.5943333333335,
+    "per_co_with_one": 1330.4832222222221,
+    "per_co_all": 1513.4484222222222,
+    "maps": 29193.0
+   }
+  },
+  "仕入税額控除なし（+10%）": {
+   "1": {
+    "recurring": 36708.91666666667,
+    "per_co_recurring": 36708.91666666667,
+    "per_co_with_one": 40297.80555555556,
+    "per_co_all": 40480.77075555556,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 36814.51666666667,
+    "per_co_recurring": 7362.903333333334,
+    "per_co_with_one": 8080.681111111112,
+    "per_co_all": 8263.646311111112,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 47708.47666666667,
+    "per_co_recurring": 4770.847666666667,
+    "per_co_with_one": 5129.736555555556,
+    "per_co_all": 5312.701755555556,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 68802.07666666668,
+    "per_co_recurring": 3440.1038333333336,
+    "per_co_with_one": 3619.5482777777784,
+    "per_co_all": 3802.5134777777785,
+    "maps": 2603.7000000000003
+   },
+   "50": {
+    "recurring": 85876.77666666667,
+    "per_co_recurring": 1717.5355333333334,
+    "per_co_with_one": 1789.3133111111113,
+    "per_co_all": 1972.2785111111111,
+    "maps": 10414.800000000001
+   },
+   "100": {
+    "recurring": 126705.37666666669,
+    "per_co_recurring": 1267.053766666667,
+    "per_co_with_one": 1302.9426555555558,
+    "per_co_all": 1485.9078555555557,
+    "maps": 32112.300000000003
+   }
+  },
+  "サポート問合せ 月8件・6往復": {
+   "1": {
+    "recurring": 34352.833333333336,
+    "per_co_recurring": 34352.833333333336,
+    "per_co_with_one": 37941.722222222226,
+    "per_co_all": 38124.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34736.833333333336,
+    "per_co_recurring": 6947.366666666667,
+    "per_co_with_one": 7665.144444444445,
+    "per_co_all": 7848.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 45000.433333333334,
+    "per_co_recurring": 4500.043333333333,
+    "per_co_with_one": 4858.932222222223,
+    "per_co_all": 5041.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 64896.433333333334,
+    "per_co_recurring": 3244.8216666666667,
+    "per_co_with_one": 3424.266111111111,
+    "per_co_all": 3607.2313111111116,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 83033.43333333333,
+    "per_co_recurring": 1660.6686666666667,
+    "per_co_with_one": 1732.4464444444445,
+    "per_co_all": 1915.4116444444444,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 124659.43333333333,
+    "per_co_recurring": 1246.5943333333335,
+    "per_co_with_one": 1282.4832222222221,
+    "per_co_all": 1465.4484222222222,
+    "maps": 29193.0
+   }
+  },
+  "外部脆弱性診断 50万円（N20以上）": {
+   "1": {
+    "recurring": 34280.833333333336,
+    "per_co_recurring": 34280.833333333336,
+    "per_co_with_one": 37869.722222222226,
+    "per_co_all": 38052.687422222225,
+    "maps": 0.0
+   },
+   "5": {
+    "recurring": 34376.833333333336,
+    "per_co_recurring": 6875.366666666667,
+    "per_co_with_one": 7593.144444444445,
+    "per_co_all": 7776.109644444446,
+    "maps": 0.0
+   },
+   "10": {
+    "recurring": 44280.433333333334,
+    "per_co_recurring": 4428.043333333333,
+    "per_co_with_one": 4786.932222222223,
+    "per_co_all": 4969.897422222222,
+    "maps": 0.0
+   },
+   "20": {
+    "recurring": 63456.433333333334,
+    "per_co_recurring": 3172.8216666666667,
+    "per_co_with_one": 4046.710555555556,
+    "per_co_all": 4229.675755555556,
+    "maps": 2367.0
+   },
+   "50": {
+    "recurring": 79433.43333333333,
+    "per_co_recurring": 1588.6686666666667,
+    "per_co_with_one": 1938.2242222222224,
+    "per_co_all": 2121.189422222222,
+    "maps": 9468.0
+   },
+   "100": {
+    "recurring": 117459.43333333333,
+    "per_co_recurring": 1174.5943333333335,
+    "per_co_with_one": 1349.372111111111,
+    "per_co_all": 1532.337311111111,
+    "maps": 29193.0
+   }
+  }
+ },
+ "first_dollar": {
+  "悲観": {
+   "Google Maps Geocoding": 17,
+   "Google Maps Routes": 4,
+   "Supabase DB超過": 102,
+   "Supabase Storage超過": 26,
+   "Supabase 通信量超過": 35,
+   "Supabase Edge超過": 23,
+   "Supabase MAU超過": null,
+   "Vercel 従量(クレジット超過)": 115,
+   "メール送信 Resend(無料枠を超える)": 7,
+   "Supabase が Small 以上に": 1,
+   "Supabase が Medium に": 21,
+   "PITR を入れる": 1,
+   "監視ツール契約": 5
+  },
+  "基本": {
+   "Google Maps Geocoding": 51,
+   "Google Maps Routes": 11,
+   "Supabase DB超過": 272,
+   "Supabase Storage超過": 101,
+   "Supabase 通信量超過": 214,
+   "Supabase Edge超過": 163,
+   "Supabase MAU超過": null,
+   "Vercel 従量(クレジット超過)": 1070,
+   "メール送信 Resend(無料枠を超える)": 33,
+   "Supabase が Small 以上に": 11,
+   "Supabase が Medium に": 61,
+   "PITR を入れる": 20,
+   "監視ツール契約": 10
+  },
+  "楽観": {
+   "Google Maps Geocoding": 167,
+   "Google Maps Routes": 167,
+   "Supabase DB超過": 815,
+   "Supabase Storage超過": 334,
+   "Supabase 通信量超過": 1025,
+   "Supabase Edge超過": 773,
+   "Supabase MAU超過": null,
+   "Vercel 従量(クレジット超過)": null,
+   "メール送信 Resend(無料枠を超える)": 105,
+   "Supabase が Small 以上に": 31,
+   "Supabase が Medium に": 151,
+   "PITR を入れる": null,
+   "監視ツール契約": 20
+  }
+ },
+ "free_value": {
+  "1": {
+   "Google Maps Geocoding 無料1万件": 157.8,
+   "Google Maps Routes 無料枠": 236.70000000000002,
+   "Supabase DB 8GB 含有": 1.541015625,
+   "Supabase Storage 100GB 含有": 3.3611400000000002,
+   "Supabase 通信量 250GB 含有": 16.64296875,
+   "Supabase Edge 200万回 含有": 3.88188,
+   "Supabase MAU 10万 含有": 4.1028,
+   "Vercel 20ドル利用クレジット": 2.3497296666666667,
+   "Vercel 転送1TB・CDN枠(クレジット前)": 10.847172,
+   "Supabase コンピュート10ドルクレジット(Micro分)": 1578.0
+  },
+  "5": {
+   "Google Maps Geocoding 無料1万件": 789.0,
+   "Google Maps Routes 無料枠": 1183.5,
+   "Supabase DB 8GB 含有": 3.8525390625000004,
+   "Supabase Storage 100GB 含有": 16.8057,
+   "Supabase 通信量 250GB 含有": 83.21484375,
+   "Supabase Edge 200万回 含有": 19.4094,
+   "Supabase MAU 10万 含有": 20.514000000000003,
+   "Vercel 20ドル利用クレジット": 11.748648333333334,
+   "Vercel 転送1TB・CDN枠(クレジット前)": 54.23586000000002,
+   "Supabase コンピュート10ドルクレジット(Micro分)": 1578.0
+  },
+  "10": {
+   "Google Maps Geocoding 無料1万件": 1578.0,
+   "Google Maps Routes 無料枠": 2367.0,
+   "Supabase DB 8GB 含有": 6.741943359375001,
+   "Supabase Storage 100GB 含有": 33.6114,
+   "Supabase 通信量 250GB 含有": 166.4296875,
+   "Supabase Edge 200万回 含有": 38.8188,
+   "Supabase MAU 10万 含有": 41.028000000000006,
+   "Vercel 20ドル利用クレジット": 23.497296666666667,
+   "Vercel 転送1TB・CDN枠(クレジット前)": 108.47172000000003,
+   "Supabase コンピュート10ドルクレジット(Micro分)": 1578.0
+  },
+  "20": {
+   "Google Maps Geocoding 無料1万件": 3156.0,
+   "Google Maps Routes 無料枠": 2367.0,
+   "Supabase DB 8GB 含有": 12.520751953125002,
+   "Supabase Storage 100GB 含有": 67.2228,
+   "Supabase 通信量 250GB 含有": 332.859375,
+   "Supabase Edge 200万回 含有": 77.6376,
+   "Supabase MAU 10万 含有": 82.05600000000001,
+   "Vercel 20ドル利用クレジット": 46.994593333333334,
+   "Vercel 転送1TB・CDN枠(クレジット前)": 216.94344000000007,
+   "Supabase コンピュート10ドルクレジット(Micro分)": 1578.0
+  },
+  "50": {
+   "Google Maps Geocoding 無料1万件": 7890.000000000001,
+   "Google Maps Routes 無料枠": 2367.0,
+   "Supabase DB 8GB 含有": 29.857177734375004,
+   "Supabase Storage 100GB 含有": 168.05700000000002,
+   "Supabase 通信量 250GB 含有": 832.1484375000001,
+   "Supabase Edge 200万回 含有": 194.09400000000002,
+   "Supabase MAU 10万 含有": 205.14000000000001,
+   "Vercel 20ドル利用クレジット": 117.48648333333337,
+   "Vercel 転送1TB・CDN枠(クレジット前)": 542.3585999999999,
+   "Supabase コンピュート10ドルクレジット(Micro分)": 1578.0
+  },
+  "100": {
+   "Google Maps Geocoding 無料1万件": 7890.000000000001,
+   "Google Maps Routes 無料枠": 2367.0,
+   "Supabase DB 8GB 含有": 58.75122070312501,
+   "Supabase Storage 100GB 含有": 336.11400000000003,
+   "Supabase 通信量 250GB 含有": 1664.2968750000002,
+   "Supabase Edge 200万回 含有": 388.18800000000005,
+   "Supabase MAU 10万 含有": 410.28000000000003,
+   "Vercel 20ドル利用クレジット": 234.97296666666674,
+   "Vercel 転送1TB・CDN枠(クレジット前)": 1084.7171999999998,
+   "Supabase コンピュート10ドルクレジット(Micro分)": 1578.0
+  }
+ },
+ "fixed_matrix": {
+  "席1|Micro": {
+   "usd": 45.0,
+   "jpy": 7101.000000000001
+  },
+  "席1|Small": {
+   "usd": 50.0,
+   "jpy": 7890.000000000001
+  },
+  "席1|Medium": {
+   "usd": 95.0,
+   "jpy": 14991.000000000002
+  },
+  "席1|Small+PITR7日": {
+   "usd": 150.0,
+   "jpy": 23670.0
+  },
+  "席1|Medium+PITR7日": {
+   "usd": 195.0,
+   "jpy": 30771.000000000004
+  },
+  "席2|Micro": {
+   "usd": 65.0,
+   "jpy": 10257.0
+  },
+  "席2|Small": {
+   "usd": 70.0,
+   "jpy": 11046.0
+  },
+  "席2|Medium": {
+   "usd": 115.0,
+   "jpy": 18147.0
+  },
+  "席2|Small+PITR7日": {
+   "usd": 170.0,
+   "jpy": 26826.000000000004
+  },
+  "席2|Medium+PITR7日": {
+   "usd": 215.0,
+   "jpy": 33927.0
+  },
+  "席3|Micro": {
+   "usd": 85.0,
+   "jpy": 13413.000000000002
+  },
+  "席3|Small": {
+   "usd": 90.0,
+   "jpy": 14202.000000000002
+  },
+  "席3|Medium": {
+   "usd": 135.0,
+   "jpy": 21303.0
+  },
+  "席3|Small+PITR7日": {
+   "usd": 190.0,
+   "jpy": 29982.000000000004
+  },
+  "席3|Medium+PITR7日": {
+   "usd": 235.0,
+   "jpy": 37083.0
+  }
+ },
+ "maps_unit": {
+  "Essentials": {
+   "usd": 0.015,
+   "jpy": 2.367
+  },
+  "Pro": {
+   "usd": 0.02,
+   "jpy": 3.156
+  },
+  "Enterprise": {
+   "usd": 0.025,
+   "jpy": 3.9450000000000003
+  }
+ },
+ "assumptions": {
+  "悲観": {
+   "name": "悲観",
+   "users_per_co": 15,
+   "codes_per_user": 10,
+   "invites_per_user": 0.5,
+   "searches_per_co": 300,
+   "daily_cap_per_co": 30,
+   "route_sku": "Enterprise",
+   "db_mb_per_co_year": 40.0,
+   "db_years": 2.0,
+   "db_base_mb": 50.0,
+   "photo_gb_per_co": 4.0,
+   "egress_mb_per_user": 500.0,
+   "edge_calls_per_user": 6000,
+   "vercel_mb_per_user": 200.0,
+   "vercel_req_per_user": 1500,
+   "vercel_invoc_per_user": 1000,
+   "vercel_cpu_s": 0.15,
+   "vercel_mem_gb": 0.25,
+   "vercel_mem_s": 0.25,
+   "seats": 2,
+   "compute_policy": [
+    [
+     1,
+     "Small"
+    ],
+    [
+     21,
+     "Medium"
+    ]
+   ],
+   "pitr_from": 1,
+   "domain": "com",
+   "domains": 2,
+   "workspace_jpy": 1600,
+   "monitor_from": 5,
+   "helpdesk_from": 5,
+   "ai_inq_per_co": 8,
+   "ai_turns": 6,
+   "ai_model": "sonnet",
+   "ai_ops_jpy": 5000,
+   "ins_year_jpy": 300000,
+   "ins_step": [
+    [
+     50,
+     1.5
+    ],
+    [
+     100,
+     2.5
+    ]
+   ],
+   "tax_month_jpy": 20000,
+   "tax_year_once_jpy": 0,
+   "openmeteo": true,
+   "arpu_ex_tax": 4980,
+   "card_share": 0.6,
+   "store_share": 0.0,
+   "onetime": {
+    "legal": 150000,
+    "tm": 29200,
+    "vuln_from": 20,
+    "vuln": 500000
+   },
+   "vat_nondeductible": false
+  },
+  "基本": {
+   "name": "基本",
+   "users_per_co": 8,
+   "codes_per_user": 4,
+   "invites_per_user": 0.25,
+   "searches_per_co": 100,
+   "daily_cap_per_co": 30,
+   "route_sku": "Enterprise",
+   "db_mb_per_co_year": 15.0,
+   "db_years": 2.0,
+   "db_base_mb": 50.0,
+   "photo_gb_per_co": 1.0,
+   "egress_mb_per_user": 150.0,
+   "edge_calls_per_user": 1500,
+   "vercel_mb_per_user": 50.0,
+   "vercel_req_per_user": 300,
+   "vercel_invoc_per_user": 200,
+   "vercel_cpu_s": 0.15,
+   "vercel_mem_gb": 0.25,
+   "vercel_mem_s": 0.25,
+   "seats": 1,
+   "compute_policy": [
+    [
+     1,
+     "Micro"
+    ],
+    [
+     11,
+     "Small"
+    ],
+    [
+     61,
+     "Medium"
+    ]
+   ],
+   "pitr_from": 20,
+   "domain": "com",
+   "domains": 1,
+   "workspace_jpy": 800,
+   "monitor_from": 10,
+   "helpdesk_from": 10,
+   "ai_inq_per_co": 3,
+   "ai_turns": 4,
+   "ai_model": "sonnet",
+   "ai_ops_jpy": 2000,
+   "ins_year_jpy": 120000,
+   "ins_step": [
+    [
+     50,
+     1.5
+    ],
+    [
+     100,
+     2.5
+    ]
+   ],
+   "tax_month_jpy": 8000,
+   "tax_year_once_jpy": 0,
+   "openmeteo": true,
+   "arpu_ex_tax": 4980,
+   "card_share": 0.6,
+   "store_share": 0.0,
+   "onetime": {
+    "legal": 100000,
+    "tm": 29200,
+    "vuln_from": null,
+    "vuln": 0
+   },
+   "vat_nondeductible": false
+  },
+  "楽観": {
+   "name": "楽観",
+   "users_per_co": 5,
+   "codes_per_user": 2,
+   "invites_per_user": 0.1,
+   "searches_per_co": 30,
+   "daily_cap_per_co": 30,
+   "route_sku": "Pro",
+   "db_mb_per_co_year": 5.0,
+   "db_years": 2.0,
+   "db_base_mb": 50.0,
+   "photo_gb_per_co": 0.3,
+   "egress_mb_per_user": 50.0,
+   "edge_calls_per_user": 500,
+   "vercel_mb_per_user": 20.0,
+   "vercel_req_per_user": 100,
+   "vercel_invoc_per_user": 50,
+   "vercel_cpu_s": 0.15,
+   "vercel_mem_gb": 0.25,
+   "vercel_mem_s": 0.25,
+   "seats": 1,
+   "compute_policy": [
+    [
+     1,
+     "Micro"
+    ],
+    [
+     31,
+     "Small"
+    ],
+    [
+     151,
+     "Medium"
+    ]
+   ],
+   "pitr_from": null,
+   "domain": "com",
+   "domains": 1,
+   "workspace_jpy": 0,
+   "monitor_from": 20,
+   "helpdesk_from": 20,
+   "ai_inq_per_co": 1,
+   "ai_turns": 3,
+   "ai_model": "sonnet",
+   "ai_ops_jpy": 1000,
+   "ins_year_jpy": 50000,
+   "ins_step": [
+    [
+     50,
+     1.5
+    ],
+    [
+     100,
+     2.5
+    ]
+   ],
+   "tax_month_jpy": 3000,
+   "tax_year_once_jpy": 0,
+   "openmeteo": false,
+   "arpu_ex_tax": 4980,
+   "card_share": 0.6,
+   "store_share": 0.0,
+   "onetime": {
+    "legal": 50000,
+    "tm": 0,
+    "vuln_from": null,
+    "vuln": 0
+   },
+   "vat_nondeductible": false
+  }
+ },
+ "onetime_items": {
+  "悲観": {
+   "legal": 150000,
+   "tm": 29200,
+   "vuln_from": 20,
+   "vuln": 500000
+  },
+  "基本": {
+   "legal": 100000,
+   "tm": 29200,
+   "vuln_from": null,
+   "vuln": 0
+  },
+  "楽観": {
+   "legal": 50000,
+   "tm": 0,
+   "vuln_from": null,
+   "vuln": 0
+  }
+ },
+ "minimum_fixed_jpy_month": 8613.250000000002,
+ "maps_per_co_jpy": {
+  "Essentials|30": 0.0,
+  "Essentials|100": 78.9,
+  "Essentials|200": 315.6,
+  "Essentials|300": 552.3,
+  "Essentials|500": 1025.7,
+  "Essentials|900": 1862.0400000000002,
+  "Pro|30": 0.0,
+  "Pro|100": 157.8,
+  "Pro|200": 473.4,
+  "Pro|300": 789.0,
+  "Pro|500": 1420.2,
+  "Pro|900": 2572.14,
+  "Enterprise|30": 47.34,
+  "Enterprise|100": 291.93,
+  "Enterprise|200": 686.43,
+  "Enterprise|300": 1080.93,
+  "Enterprise|500": 1869.93,
+  "Enterprise|900": 3337.4700000000007
+ },
+ "human_time_reference_jpy_per_co": {
+  "0.1時間/社/月": 322.90000000000003,
+  "0.25時間/社/月": 807.25,
+  "0.5時間/社/月": 1614.5,
+  "1.0時間/社/月": 3229.0
+ },
+ "daily_cap_ceiling_note": "会社1日上限×30日×(Geocoding2+Routes1)。上限の実値は不明（仮置き30回/日）",
+ "breakeven_N_cost_only": {
+  "悲観": {
+   "2980": 85,
+   "3980": 46,
+   "4980": 33,
+   "5980": 26,
+   "7800": 15,
+   "9800": 12
+  },
+  "基本": {
+   "2980": 18,
+   "3980": 13,
+   "4980": 8,
+   "5980": 7,
+   "7800": 6,
+   "9800": 5
+  },
+  "楽観": {
+   "2980": 7,
+   "3980": 5,
+   "4980": 4,
+   "5980": 4,
+   "7800": 3,
+   "9800": 2
+  }
+ }
+}

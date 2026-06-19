@@ -1,0 +1,5818 @@
+{
+  "summary": {
+    "ts": "2026-11-19T15:57:37.229Z",
+    "tenantA": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+    "tenantB": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+    "rpc": 88,
+    "calls": 198,
+    "denyAuth": 55,
+    "bad": 0,
+    "unverified": 85,
+    "mustControlFailed": [],
+    "controlOk": 45,
+    "genericCases": 69
+  },
+  "control": {
+    "app_report_session_fresh": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": false,
+      "generic": true
+    },
+    "can_view_business": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": true,
+      "generic": false
+    },
+    "can_view_money": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": false,
+      "generic": true
+    },
+    "can_view_wages": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": false,
+      "generic": true
+    },
+    "can_write_business": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": true,
+      "generic": false
+    },
+    "company_share_accept": {
+      "ok": false,
+      "status": 400,
+      "head": "{\"code\":\"22023\",\"details\":null,\"hint\":null,\"message\":\"company_share_invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "company_share_status": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"agreed\": false, \"user_id\": \"3bed500f-ad68-41d3-a47e-6b5e867c0b15\", \"version\": \"2026-10-09\", \"tenant_id\": \"c432eac4-34e5-451d-afd3-1898a05a3f6e\", \"accepted_at\"",
+      "must": false,
+      "generic": true
+    },
+    "company_share_status_v2": {
+      "ok": false,
+      "status": 400,
+      "head": "{\"code\":\"22023\",\"details\":null,\"hint\":null,\"message\":\"company_share_invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "cost_sheet_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"sheets\": []}",
+      "must": true,
+      "generic": false
+    },
+    "cost_sheet_save": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"sheet\": {\"rows\": [], \"site_id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\", \"version\": 1, \"updated_at\": \"2026-11-19T15:57:40.301559+00:00\", \"estimate_id\": null}, ",
+      "must": true,
+      "generic": false
+    },
+    "deactivate_member": {
+      "ok": false,
+      "status": 403,
+      "head": "{\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"社長は無効にできません（運営側の手続きが必要）\"}",
+      "must": false,
+      "generic": true
+    },
+    "estimate_delete": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "estimate_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"estimates\": []}",
+      "must": true,
+      "generic": false
+    },
+    "estimate_save": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"saved\", \"estimate\": {\"id\": \"f525bd13-1d87-4452-94d7-bf175229337c\", \"doc\": {}, \"type\": \"strategy\", \"title\": \"【試験】xtA-mwnqhjtq\", \"status\": \"draft\", \"s",
+      "must": true,
+      "generic": false
+    },
+    "has_role": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": true,
+      "generic": false
+    },
+    "invite_revoke": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "is_member": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": true,
+      "generic": false
+    },
+    "join_code_check": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"invalid_code\"}",
+      "must": false,
+      "generic": true
+    },
+    "join_code_issue": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"code\": \"FF637E24B106\", \"result\": \"ok\", \"expires_at\": \"2026-11-20T15:57:41.784531+00:00\"}",
+      "must": false,
+      "generic": true
+    },
+    "join_code_revoke": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"revoked\": 1, \"canceled_pending\": 0}",
+      "must": false,
+      "generic": true
+    },
+    "join_request_cancel": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "join_request_create": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"invalid_code\"}",
+      "must": false,
+      "generic": true
+    },
+    "join_request_decide": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"forbidden\"}",
+      "must": false,
+      "generic": true
+    },
+    "join_request_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"requests\": []}",
+      "must": false,
+      "generic": true
+    },
+    "join_request_mine": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"requests\": []}",
+      "must": false,
+      "generic": true
+    },
+    "kotae_session_retention_status": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": null, \"user_id\": \"3bed500f-ad68-41d3-a47e-6b5e867c0b15\", \"eligible\": true, \"session_id\": \"56429000-fab5-4436-9568-c8a4b8d95974\", \"life_policy\": \"std3",
+      "must": false,
+      "generic": true
+    },
+    "ledger_bank_get": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"bank\": null, \"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "ledger_bank_save": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"key:title\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "ledger_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"sites\": [], \"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "ledger_save": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"juchu_key:title\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "ledger_settings_get": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"settings\": null}",
+      "must": false,
+      "generic": true
+    },
+    "ledger_settings_save": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"key:title\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "master_delete": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "master_hide": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "master_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"kind\": \"site\", \"next\": null, \"items\": [{\"id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\", \"kind\": \"site\", \"name\": \"【試験】xtA-mwnqhjtq\", \"hidden\": false, \"status\": \"",
+      "must": true,
+      "generic": false
+    },
+    "master_same_names": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"kind\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "master_save": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"item\": {\"id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\", \"kind\": \"site\", \"name\": \"【試験】xtA-mwnqhjtq-site\", \"hidden\": false, \"status\": \"active\", \"address\": null, \"",
+      "must": true,
+      "generic": false
+    },
+    "master_usage_counts": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "member_link_worker": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"link\": \"linked\", \"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "member_reactivate": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"self\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "member_set_name": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "member_set_role": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "member_unlink_worker": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"unlinked\": 1}",
+      "must": false,
+      "generic": true
+    },
+    "member_workers": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"workers\": [{\"name\": \"【試験】xtA-mwnqhjtq\", \"short\": null, \"linked\": false, \"status\": \"active\", \"worker_id\": \"6140c8c7-bb4f-4298-a99f-44a435cf7b85",
+      "must": true,
+      "generic": false
+    },
+    "members_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"invites\": [], \"members\": [{\"kind\": \"admin\", \"role\": \"owner\", \"email\": \"xtenant-a-mwnqhjtq@trial.test\", \"status\": \"active\", \"is_self\": true, \"u",
+      "must": true,
+      "generic": false
+    },
+    "pipeline_delete": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"items\": [], \"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "pipeline_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"items\": [], \"result\": \"ok\"}",
+      "must": true,
+      "generic": false
+    },
+    "pipeline_save": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"item\": {\"id\": \"2682d13c-9998-4436-8e56-0e05c28ca032\", \"note\": null, \"stage\": \"lead\", \"site_id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\", \"version\": 1, \"site_na",
+      "must": true,
+      "generic": false
+    },
+    "receipt_cancel": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_commit": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_consent_accept": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"surface\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_consent_status": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"known\": false, \"agreed\": false, \"result\": \"ok\", \"version\": \"x\", \"accepted_at\": null, \"document_sha256\": null}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"receipts\": [], \"admin_view\": true, \"fetched_at\": \"2026-11-19T15:57:48.199939+00:00\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_ocr_gate": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_reserve": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"payload_keys\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_upload_target": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_view_target": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "receipt_withdraw": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_approval_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"ok\", \"approvals\": [], \"can_approve\": true}",
+      "must": false,
+      "generic": true
+    },
+    "report_approve": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_submitted\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_delete": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"id\": \"7d01ba63-bf2b-4b6a-8c0e-15461505e5be\", \"result\": \"deleted\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_link_receipt": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"report\", \"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"to\": \"2026-12-31\", \"from\": \"2026-10-01\", \"result\": \"ok\", \"reports\": [], \"can_delete\": true, \"fetched_at\": \"2026-11-19T15:57:51.097377+00:00\", \"money_visible\":",
+      "must": true,
+      "generic": false
+    },
+    "report_receipt_list": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_reopen": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_save": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"report\": {\"id\": \"c4e449d6-2b90-4629-b134-fec63c99f6fe\", \"doc\": {\"note\": \"【試験】xtA-mwnqhjtq\"}, \"mine\": true, \"money\": {}, \"site_id\": \"b5fc8c2d-4ac2-4aca-a512-ac",
+      "must": true,
+      "generic": false
+    },
+    "report_submit": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_unapprove": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_approved\"}",
+      "must": false,
+      "generic": true
+    },
+    "report_unlink_receipt": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"unlinked\", \"already\": true, \"present\": false}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_catalog_search": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"catalog_type\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_delete": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"legacy_unconverted\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_legacy_repair": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"payload_keys\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_legacy_repair_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"items\": [], \"sites\": [{\"id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\", \"name\": \"【試験】xtA-mwnqhjtq-site\"}], \"total\": 0, \"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"to\": \"2026-12-31\", \"from\": \"2026-10-01\", \"sites\": [{\"id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\", \"name\": \"【試験】xtA-mwnqhjtq-site\", \"status\": \"lead\", \"client_i",
+      "must": true,
+      "generic": false
+    },
+    "schedule_review_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"items\": [], \"total\": 0, \"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_save": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"result\": \"saved\", \"schedule\": {\"id\": \"fb560e0c-cb83-4d09-8e48-f0eecd385ab0\", \"source\": \"app\", \"status\": \"Active\", \"content\": \"【試験】xtA-mwnqhjtq\", \"deleted\": fa",
+      "must": true,
+      "generic": false
+    },
+    "schedule_save_imported": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"args\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "schedule_sync_state": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"at\": \"2026-11-19T15:57:56.352846+00:00\", \"rev\": \"11\", \"result\": \"ok\", \"notes_ok\": true}",
+      "must": false,
+      "generic": true
+    },
+    "session_alive": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": false,
+      "generic": true
+    },
+    "session_verified": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": false,
+      "generic": true
+    },
+    "site_library_can_read": {
+      "ok": true,
+      "status": 200,
+      "head": "true",
+      "must": false,
+      "generic": true
+    },
+    "site_library_confirm_upload": {
+      "ok": false,
+      "status": 400,
+      "head": "{\"code\":\"P0001\",\"details\":null,\"hint\":null,\"message\":\"document_required\"}",
+      "must": false,
+      "generic": true
+    },
+    "site_library_rpc": {
+      "ok": false,
+      "status": 403,
+      "head": "{\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"library_disabled\"}",
+      "must": false,
+      "generic": true
+    },
+    "site_span_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"spans\": [{\"end\": \"2026-11-03\", \"count\": 1, \"start\": \"2026-11-03\", \"site_id\": \"b5fc8c2d-4ac2-4aca-a512-ac5288005605\"}], \"result\": \"ok\", \"fetched_at\": \"2026-11-",
+      "must": true,
+      "generic": false
+    },
+    "trade_master_hide": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"result\": \"not_found\"}",
+      "must": false,
+      "generic": true
+    },
+    "trade_master_list": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"items\": [], \"result\": \"ok\", \"money_visible\": true}",
+      "must": false,
+      "generic": true
+    },
+    "trade_master_save": {
+      "ok": false,
+      "status": 200,
+      "head": "{\"reason\": \"key:title\", \"result\": \"invalid\"}",
+      "must": false,
+      "generic": true
+    },
+    "ukerunja_import_dupes": {
+      "ok": true,
+      "status": 200,
+      "head": "{\"dupes\": [], \"result\": \"ok\"}",
+      "must": false,
+      "generic": true
+    }
+  },
+  "results": [
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "app_report_session_fresh",
+      "status": 200,
+      "verdict": "control-ok",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "can_view_business",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "can_view_business",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "can_view_money",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(empty)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "can_view_money",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "can_view_wages",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(empty)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "can_view_wages",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "can_write_business",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "can_write_business",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "company_share_accept",
+      "status": 403,
+      "verdict": "unverified(generic)-deny-auth",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "company_share_accept",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "company_share_status",
+      "status": 403,
+      "verdict": "unverified(generic)-deny-auth",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "company_share_status",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "company_share_status_v2",
+      "status": 403,
+      "verdict": "unverified(generic)-deny-auth",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "company_share_status_v2",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "cost_sheet_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "cost_sheet_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "cost_sheet_save",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "cost_sheet_save",
+      "status": 200,
+      "verdict": "deny-200(invalid)?",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "deactivate_member",
+      "status": 403,
+      "verdict": "unverified(generic)-deny-auth",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "deactivate_member",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "estimate_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "estimate_delete",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "estimate_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "estimate_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "estimate_save",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "estimate_save",
+      "status": 200,
+      "verdict": "deny-200(invalid)?",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "has_role",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "has_role",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "invite_revoke",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "invite_revoke",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "is_member",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "is_member",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "join_code_check",
+      "status": 200,
+      "verdict": "control-200",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "join_code_issue",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "join_code_issue",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "join_code_revoke",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "join_code_revoke",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "join_request_cancel",
+      "status": 200,
+      "verdict": "control-200",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "join_request_create",
+      "status": 200,
+      "verdict": "control-200",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "join_request_decide",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "join_request_decide",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "join_request_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "join_request_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "join_request_mine",
+      "status": 200,
+      "verdict": "control-ok",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "kotae_session_retention_status",
+      "status": 200,
+      "verdict": "control-200",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ledger_bank_get",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ledger_bank_get",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ledger_bank_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ledger_bank_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ledger_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ledger_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ledger_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ledger_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ledger_settings_get",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ledger_settings_get",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ledger_settings_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ledger_settings_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "master_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "master_delete",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "master_hide",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "master_hide",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "master_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "master_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "master_same_names",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "master_same_names",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "master_save",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "master_save",
+      "status": 200,
+      "verdict": "deny-200(not_found)?",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "master_usage_counts",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "master_usage_counts",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "member_link_worker",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "member_link_worker",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_member)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "member_reactivate",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "member_reactivate",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "member_set_name",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "member_set_name",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "member_set_role",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "member_set_role",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "member_unlink_worker",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "member_unlink_worker",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "member_workers",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "member_workers",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "members_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "members_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "pipeline_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "pipeline_delete",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "pipeline_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "pipeline_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "pipeline_save",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "pipeline_save",
+      "status": 200,
+      "verdict": "deny-200(invalid)?",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_cancel",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_cancel",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_commit",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_commit",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_consent_accept",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_consent_accept",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_consent_status",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_consent_status",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_list",
+      "status": 200,
+      "verdict": "ok-noleak-nochange(idB)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_ocr_gate",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_ocr_gate",
+      "status": 200,
+      "verdict": "ok-noleak-nochange(idB)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_reserve",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_reserve",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_upload_target",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_upload_target",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_view_target",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_view_target",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "receipt_withdraw",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "receipt_withdraw",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_approval_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_approval_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_approve",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_approve",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_link_receipt",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_link_receipt",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_receipt_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_receipt_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_reopen",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_reopen",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_save",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_save",
+      "status": 200,
+      "verdict": "deny-200(invalid)?",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_submit",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_submit",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_unapprove",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_unapprove",
+      "status": 200,
+      "verdict": "ok-noleak-nochange(idB)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "report_unlink_receipt",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "report_unlink_receipt",
+      "status": 200,
+      "verdict": "ok-noleak-nochange(idB)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_catalog_search",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_catalog_search",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_delete",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(not_found)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_legacy_repair",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_legacy_repair",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_legacy_repair_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_legacy_repair_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_review_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_review_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_save",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_save",
+      "status": 200,
+      "verdict": "deny-200(invalid)?",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_save_imported",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_save_imported",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "schedule_sync_state",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "schedule_sync_state",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "session_alive",
+      "status": 200,
+      "verdict": "control-ok",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "self-only",
+      "name": "session_verified",
+      "status": 200,
+      "verdict": "control-ok",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "site_library_can_read",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(empty)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "site_library_can_read",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "site_library_confirm_upload",
+      "status": 400,
+      "verdict": "invalid-input",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "site_library_confirm_upload",
+      "status": 400,
+      "verdict": "invalid-input",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "site_library_rpc",
+      "status": 403,
+      "verdict": "unverified(generic)-deny-auth",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "site_library_rpc",
+      "status": 403,
+      "verdict": "unverified(generic)-deny-auth",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "site_span_list",
+      "status": 200,
+      "verdict": "deny-200(forbidden)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "site_span_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "trade_master_hide",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "trade_master_hide",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "trade_master_list",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "trade_master_list",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "trade_master_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "trade_master_save",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(invalid)?",
+      "control": false,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "tenantB",
+      "name": "ukerunja_import_dupes",
+      "status": 200,
+      "verdict": "unverified(generic)-deny-200(forbidden)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "rpc",
+      "mode": "idB",
+      "name": "ukerunja_import_dupes",
+      "status": 0,
+      "verdict": "n/a(no-B-id)",
+      "control": true,
+      "generic": true,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "business_partners",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "catalog_items",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "cost_plan_lines",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "daily_report_lines",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "daily_reports",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "estimate_lines",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "estimates",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "invites",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "kotae_consents",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "kotae_knowledge",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "kotae_tenant_settings",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "migration_issues",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "partner_contacts",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "schedule_resources",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "schedules",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "site_contract_items",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "site_pipeline",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "sites",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "tenant_memberships",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "tenants",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "worker_private",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "select",
+      "mode": "-",
+      "name": "workers",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "patch",
+      "mode": "-",
+      "name": "sites",
+      "status": 403,
+      "verdict": "deny-auth",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "delete",
+      "mode": "-",
+      "name": "sites",
+      "status": 403,
+      "verdict": "deny-auth",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "patch",
+      "mode": "-",
+      "name": "schedules",
+      "status": 403,
+      "verdict": "deny-auth",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "delete",
+      "mode": "-",
+      "name": "schedules",
+      "status": 403,
+      "verdict": "deny-auth",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "patch",
+      "mode": "-",
+      "name": "app_reports",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "delete",
+      "mode": "-",
+      "name": "app_reports",
+      "status": 200,
+      "verdict": "deny-200(empty)",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "patch",
+      "mode": "-",
+      "name": "workers",
+      "status": 403,
+      "verdict": "deny-auth",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    },
+    {
+      "kind": "delete",
+      "mode": "-",
+      "name": "workers",
+      "status": 403,
+      "verdict": "deny-auth",
+      "control": true,
+      "generic": false,
+      "leaks": []
+    }
+  ],
+  "full": [
+    {
+      "fn": "app_report_session_fresh",
+      "mode": "control",
+      "body": {},
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "can_view_business",
+      "mode": "control",
+      "body": {
+        "t": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "can_view_business",
+      "mode": "tenantB",
+      "body": {
+        "t": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "can_view_money",
+      "mode": "control",
+      "body": {
+        "t": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "can_view_money",
+      "mode": "tenantB",
+      "body": {
+        "t": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "can_view_wages",
+      "mode": "control",
+      "body": {
+        "t": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "can_view_wages",
+      "mode": "tenantB",
+      "body": {
+        "t": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "can_write_business",
+      "mode": "control",
+      "body": {
+        "t": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "can_write_business",
+      "mode": "tenantB",
+      "body": {
+        "t": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "company_share_accept",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_version": "x",
+        "p_document_sha256": "x",
+        "p_app_version": "x"
+      },
+      "status": 400,
+      "json": {
+        "code": "22023",
+        "details": null,
+        "hint": null,
+        "message": "company_share_invalid"
+      }
+    },
+    {
+      "fn": "company_share_accept",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_version": "x",
+        "p_document_sha256": "x",
+        "p_app_version": "x"
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "company_share_forbidden"
+      }
+    },
+    {
+      "fn": "company_share_status",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "agreed": false,
+        "user_id": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+        "version": "2026-10-09",
+        "tenant_id": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "accepted_at": null,
+        "app_version": null,
+        "document_sha256": "d57b45744c97f9988be31196694bbd50e5ed6b652da5c4856d653a5c067d5aef"
+      }
+    },
+    {
+      "fn": "company_share_status",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "company_share_forbidden"
+      }
+    },
+    {
+      "fn": "company_share_status_v2",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_version": "x"
+      },
+      "status": 400,
+      "json": {
+        "code": "22023",
+        "details": null,
+        "hint": null,
+        "message": "company_share_invalid"
+      }
+    },
+    {
+      "fn": "company_share_status_v2",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_version": "x"
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "company_share_forbidden"
+      }
+    },
+    {
+      "fn": "cost_sheet_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "sheets": []
+      }
+    },
+    {
+      "fn": "cost_sheet_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "cost_sheet_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_site": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+        "p_base_version": null,
+        "p_payload": {
+          "rows": []
+        }
+      },
+      "status": 200,
+      "json": {
+        "sheet": {
+          "rows": [],
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "version": 1,
+          "updated_at": "2026-11-19T15:57:40.301559+00:00",
+          "estimate_id": null
+        },
+        "result": "saved"
+      }
+    },
+    {
+      "fn": "cost_sheet_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_site": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+        "p_base_version": null,
+        "p_payload": {
+          "rows": []
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "cost_sheet_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_site": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+        "p_base_version": null,
+        "p_payload": {
+          "rows": []
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "site",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "deactivate_member",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "3bed500f-ad68-41d3-a47e-6b5e867c0b15"
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "社長は無効にできません（運営側の手続きが必要）"
+      }
+    },
+    {
+      "fn": "deactivate_member",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d"
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "権限がありません"
+      }
+    },
+    {
+      "fn": "estimate_delete",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "estimate_delete",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "estimate_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "estimates": []
+      }
+    },
+    {
+      "fn": "estimate_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "estimate_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_id": "fe0842fd-9473-4362-ba36-7900e968787f",
+        "p_base_version": null,
+        "p_payload": {
+          "type": "strategy",
+          "status": "draft",
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "saved",
+        "estimate": {
+          "id": "f525bd13-1d87-4452-94d7-bf175229337c",
+          "doc": {},
+          "type": "strategy",
+          "title": "【試験】xtA-mwnqhjtq",
+          "status": "draft",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "version": 1,
+          "updated_at": "2026-11-19T15:57:41.040023+00:00"
+        }
+      }
+    },
+    {
+      "fn": "estimate_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_id": "eadee6f4-8e7a-4243-97de-c3d01e003e2e",
+        "p_base_version": null,
+        "p_payload": {
+          "type": "strategy",
+          "status": "draft",
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "estimate_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_id": "2420b52a-caba-4e04-9932-3ae17f6c4643",
+        "p_base_version": null,
+        "p_payload": {
+          "type": "strategy",
+          "status": "draft",
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "site",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "has_role",
+      "mode": "control",
+      "body": {
+        "t": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "roles": [
+          "owner"
+        ]
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "has_role",
+      "mode": "tenantB",
+      "body": {
+        "t": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "roles": [
+          "owner"
+        ]
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "invite_revoke",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_invite": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "invite_revoke",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_invite": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "is_member",
+      "mode": "control",
+      "body": {
+        "t": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "is_member",
+      "mode": "tenantB",
+      "body": {
+        "t": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "join_code_check",
+      "mode": "control",
+      "body": {
+        "p_code": "ABCDEF"
+      },
+      "status": 200,
+      "json": {
+        "result": "invalid_code"
+      }
+    },
+    {
+      "fn": "join_code_issue",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_days": 1
+      },
+      "status": 200,
+      "json": {
+        "code": "FF637E24B106",
+        "result": "ok",
+        "expires_at": "2026-11-20T15:57:41.784531+00:00"
+      }
+    },
+    {
+      "fn": "join_code_issue",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_days": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "join_code_revoke",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_cancel_pending": false
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "revoked": 1,
+        "canceled_pending": 0
+      }
+    },
+    {
+      "fn": "join_code_revoke",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_cancel_pending": false
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "join_request_cancel",
+      "mode": "control",
+      "body": {
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "join_request_create",
+      "mode": "control",
+      "body": {
+        "p_code": "ABCDEF",
+        "p_note": "x",
+        "p_confirmed_name": "【試験】xtA-mwnqhjtq",
+        "p_disclosure_version": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "invalid_code"
+      }
+    },
+    {
+      "fn": "join_request_decide",
+      "mode": "control",
+      "body": {
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_approve": false,
+        "p_role": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "join_request_decide",
+      "mode": "tenantB",
+      "body": {
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_approve": false,
+        "p_role": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "join_request_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "requests": []
+      }
+    },
+    {
+      "fn": "join_request_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "join_request_mine",
+      "mode": "control",
+      "body": {},
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "requests": []
+      }
+    },
+    {
+      "fn": "kotae_session_retention_status",
+      "mode": "control",
+      "body": {},
+      "status": 200,
+      "json": {
+        "reason": null,
+        "user_id": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+        "eligible": true,
+        "session_id": "56429000-fab5-4436-9568-c8a4b8d95974",
+        "life_policy": "std30",
+        "server_now_ms": 1795103862510,
+        "session_created_at_ms": 1795103858766,
+        "absolute_expires_at_ms": 1797695858766
+      }
+    },
+    {
+      "fn": "ledger_bank_get",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "bank": null,
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "ledger_bank_get",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "ledger_bank_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "ledger_bank_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "ledger_bank_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "ledger_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "sites": [],
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "ledger_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "ledger_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_site": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+        "p_base_version": 1,
+        "p_juchu": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        },
+        "p_dekidaka": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "juchu_key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "ledger_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_site": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+        "p_base_version": 1,
+        "p_juchu": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_dekidaka": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "ledger_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_site": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+        "p_base_version": 1,
+        "p_juchu": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_dekidaka": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "site",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "ledger_settings_get",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "settings": null
+      }
+    },
+    {
+      "fn": "ledger_settings_get",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "ledger_settings_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "ledger_settings_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "ledger_settings_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "master_delete",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "bf19c1b4-d733-48c9-be7a-bcd5b493f5d9",
+        "p_kind": "site",
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "master_delete",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "1948124e-3230-4170-87a6-a23b68854ffc",
+        "p_kind": "site",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "master_hide",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "4975f6da-0aba-4548-9e05-56f234e20e92",
+        "p_kind": "site",
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_base_version": 1,
+        "p_hide": false
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "master_hide",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "f6b10b07-0ccf-4960-a19f-5c1546c1ca93",
+        "p_kind": "site",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1,
+        "p_hide": false
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "master_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_kind": "site",
+        "p_query": null,
+        "p_limit": 50,
+        "p_after_name": null,
+        "p_after_id": null,
+        "p_include_hidden": false
+      },
+      "status": 200,
+      "json": {
+        "kind": "site",
+        "next": null,
+        "items": [
+          {
+            "id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+            "kind": "site",
+            "name": "【試験】xtA-mwnqhjtq",
+            "hidden": false,
+            "status": "active",
+            "address": null,
+            "version": 1,
+            "client_id": null,
+            "short_name": null,
+            "updated_at": "2026-11-19T15:57:37.829819+00:00",
+            "from_old_web": false,
+            "welfare_rate": null,
+            "contract_type": null,
+            "money_visible": true,
+            "contract_amount": null,
+            "shown_expense_rate": null,
+            "target_margin_rate": null
+          }
+        ],
+        "result": "ok",
+        "can_hide": true,
+        "money_visible": true
+      }
+    },
+    {
+      "fn": "master_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_kind": "site",
+        "p_query": null,
+        "p_limit": 50,
+        "p_after_name": null,
+        "p_after_id": null,
+        "p_include_hidden": false
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "master_same_names",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_kind": "site",
+        "p_items": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "kind",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "master_same_names",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_kind": "site",
+        "p_items": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "kind",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "master_same_names",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_kind": "site",
+        "p_items": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "kind",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "master_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "05dbc42b-41c7-46b9-8a54-eb89ae697279",
+        "p_kind": "site",
+        "p_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+        "p_base_version": 1,
+        "p_item": {
+          "name": "【試験】xtA-mwnqhjtq-site"
+        }
+      },
+      "status": 200,
+      "json": {
+        "item": {
+          "id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "kind": "site",
+          "name": "【試験】xtA-mwnqhjtq-site",
+          "hidden": false,
+          "status": "active",
+          "address": null,
+          "version": 2,
+          "client_id": null,
+          "short_name": null,
+          "updated_at": "2026-11-19T15:57:44.78274+00:00",
+          "from_old_web": false,
+          "welfare_rate": null,
+          "contract_type": null,
+          "money_visible": true,
+          "contract_amount": null,
+          "shown_expense_rate": null,
+          "target_margin_rate": null
+        },
+        "result": "saved"
+      }
+    },
+    {
+      "fn": "master_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "2558000f-b227-4fd3-b791-cddffba2860b",
+        "p_kind": "site",
+        "p_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+        "p_base_version": 1,
+        "p_item": {
+          "name": "【試験】xtB-mwnqhjtq-site"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "master_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "8b74870b-723d-44c4-9d41-80dc9fdaf2c1",
+        "p_kind": "site",
+        "p_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+        "p_base_version": 1,
+        "p_item": {
+          "name": "【試験】xtB-mwnqhjtq-site"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "master_usage_counts",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_kind": "site",
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "master_usage_counts",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_kind": "site",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "member_link_worker",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+        "p_worker": "6140c8c7-bb4f-4298-a99f-44a435cf7b85"
+      },
+      "status": 200,
+      "json": {
+        "link": "linked",
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "member_link_worker",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d",
+        "p_worker": "8ada79b2-ad8e-4f69-9129-5f6e83cc849f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "member_link_worker",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d",
+        "p_worker": "8ada79b2-ad8e-4f69-9129-5f6e83cc849f"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_member"
+      }
+    },
+    {
+      "fn": "member_reactivate",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "3bed500f-ad68-41d3-a47e-6b5e867c0b15"
+      },
+      "status": 200,
+      "json": {
+        "reason": "self",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "member_reactivate",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "member_set_name",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+        "p_name": "【試験】xtA-mwnqhjtq"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "member_set_name",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d",
+        "p_name": "【試験】xtB-mwnqhjtq"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "member_set_role",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+        "p_kind": "site"
+      },
+      "status": 200,
+      "json": {
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "member_set_role",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d",
+        "p_kind": "site"
+      },
+      "status": 200,
+      "json": {
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "member_unlink_worker",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_user": "3bed500f-ad68-41d3-a47e-6b5e867c0b15"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "unlinked": 1
+      }
+    },
+    {
+      "fn": "member_unlink_worker",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_user": "d7145250-297c-44ba-a92b-e958c5b9fb3d"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "member_workers",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "workers": [
+          {
+            "name": "【試験】xtA-mwnqhjtq",
+            "short": null,
+            "linked": false,
+            "status": "active",
+            "worker_id": "6140c8c7-bb4f-4298-a99f-44a435cf7b85",
+            "linked_name": null,
+            "pending_invite": false
+          }
+        ]
+      }
+    },
+    {
+      "fn": "member_workers",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "members_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "invites": [],
+        "members": [
+          {
+            "kind": "admin",
+            "role": "owner",
+            "email": "xtenant-a-mwnqhjtq@trial.test",
+            "status": "active",
+            "is_self": true,
+            "user_id": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+            "worker_id": null,
+            "can_change": false,
+            "created_at": "2026-11-19T15:57:37.681604+00:00",
+            "worker_name": null,
+            "display_name": "【試験】xtA-mwnqhjtq",
+            "last_sign_in_at": "2026-11-19T15:57:38.766206+00:00"
+          }
+        ],
+        "caller_role": "owner"
+      }
+    },
+    {
+      "fn": "members_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "pipeline_delete",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "19cf7df2-aa2e-49fa-9251-03cefcf979b3",
+        "p_item_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "items": [],
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "pipeline_delete",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "4e831913-6d5e-410e-a623-a8ff5f188ed1",
+        "p_item_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "pipeline_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "items": [],
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "pipeline_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "pipeline_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "d3743c63-1c82-4c43-9aa2-56419329568f",
+        "p_item_id": "b005d74d-5c5e-4bed-b18f-a52c84bf1938",
+        "p_base_version": null,
+        "p_item": {
+          "stage": "lead",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "site_name": "【試験】xtA-mwnqhjtq",
+          "estimate_id": "EST-【試験】xtA-mwnqhjtq"
+        }
+      },
+      "status": 200,
+      "json": {
+        "item": {
+          "id": "2682d13c-9998-4436-8e56-0e05c28ca032",
+          "note": null,
+          "stage": "lead",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "version": 1,
+          "site_name": "【試験】xtA-mwnqhjtq",
+          "created_at": "2026-11-19T15:57:47.066526+00:00",
+          "eval_boost": 0,
+          "owner_name": null,
+          "project_id": null,
+          "updated_at": "2026-11-19T15:57:47.066526+00:00",
+          "client_name": null,
+          "closed_date": null,
+          "estimate_id": "EST-【試験】xtA-mwnqhjtq",
+          "onboard_date": null,
+          "project_name": null,
+          "actual_profit": 0,
+          "estimate_name": null,
+          "target_profit": 0,
+          "owner_worker_id": null
+        },
+        "items": [
+          {
+            "id": "2682d13c-9998-4436-8e56-0e05c28ca032",
+            "note": null,
+            "stage": "lead",
+            "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+            "version": 1,
+            "site_name": "【試験】xtA-mwnqhjtq",
+            "created_at": "2026-11-19T15:57:47.066526+00:00",
+            "eval_boost": 0,
+            "owner_name": null,
+            "project_id": null,
+            "updated_at": "2026-11-19T15:57:47.066526+00:00",
+            "client_name": null,
+            "closed_date": null,
+            "estimate_id": "EST-【試験】xtA-mwnqhjtq",
+            "onboard_date": null,
+            "project_name": null,
+            "actual_profit": 0,
+            "estimate_name": null,
+            "target_profit": 0,
+            "owner_worker_id": null
+          }
+        ],
+        "result": "saved",
+        "auto_assigned": false
+      }
+    },
+    {
+      "fn": "pipeline_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "adf99523-7754-4d79-a9fb-4997ed68ae1a",
+        "p_item_id": "7adcf6e4-b00e-4849-8e6e-4c506e5583e4",
+        "p_base_version": null,
+        "p_item": {
+          "stage": "lead",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+          "site_name": "【試験】xtB-mwnqhjtq",
+          "estimate_id": "EST-【試験】xtB-mwnqhjtq"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "pipeline_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "19c44bb6-c346-4045-b3ec-b4f6b182fecd",
+        "p_item_id": "f5ae3b1f-1708-47f3-8961-c8027ee55108",
+        "p_base_version": null,
+        "p_item": {
+          "stage": "lead",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+          "site_name": "【試験】xtB-mwnqhjtq",
+          "estimate_id": "EST-【試験】xtB-mwnqhjtq"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "site",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "receipt_cancel",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "b2dc9bdd-8e22-4ad0-b800-352de85c057b",
+        "p_receipt": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "receipt_cancel",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "7e96fb72-e6ce-4d29-9c6a-db42e4c66763",
+        "p_receipt": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_commit",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_receipt": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "receipt_commit",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_receipt": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_consent_accept",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_version": "x",
+        "p_document_sha256": "x",
+        "p_surface": "x"
+      },
+      "status": 200,
+      "json": {
+        "reason": "surface",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "receipt_consent_accept",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_version": "x",
+        "p_document_sha256": "x",
+        "p_surface": "x"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_consent_status",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_version": "x"
+      },
+      "status": 200,
+      "json": {
+        "known": false,
+        "agreed": false,
+        "result": "ok",
+        "version": "x",
+        "accepted_at": null,
+        "document_sha256": null
+      }
+    },
+    {
+      "fn": "receipt_consent_status",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_version": "x"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_from": "2026-11-01",
+        "p_to": "2026-11-01",
+        "p_schedule": "2794f3e0-2475-44fa-b45f-bf41ec4371f2"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "receipts": [],
+        "admin_view": true,
+        "fetched_at": "2026-11-19T15:57:48.199939+00:00"
+      }
+    },
+    {
+      "fn": "receipt_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_from": "2026-11-01",
+        "p_to": "2026-11-01",
+        "p_schedule": "88d958eb-b781-477a-81b5-48e567dd5f66"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_list",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_from": "2026-11-01",
+        "p_to": "2026-11-01",
+        "p_schedule": "88d958eb-b781-477a-81b5-48e567dd5f66"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "receipts": [],
+        "admin_view": true,
+        "fetched_at": "2026-11-19T15:57:48.379089+00:00"
+      }
+    },
+    {
+      "fn": "receipt_ocr_gate",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_schedule": "2794f3e0-2475-44fa-b45f-bf41ec4371f2",
+        "p_occ_date": "2026-11-01"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "receipt_ocr_gate",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_schedule": "88d958eb-b781-477a-81b5-48e567dd5f66",
+        "p_occ_date": "2026-11-01"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_ocr_gate",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_schedule": "88d958eb-b781-477a-81b5-48e567dd5f66",
+        "p_occ_date": "2026-11-01"
+      },
+      "status": 200,
+      "json": {
+        "result": "schedule_not_found"
+      }
+    },
+    {
+      "fn": "receipt_reserve",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "5131cb4f-565a-452a-9606-07e096ff0dd1",
+        "p_payload": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "payload_keys",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "receipt_reserve",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "5bfb1e62-b8b6-4b59-9757-94e21a78f6b1",
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_reserve",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "758baa7c-be91-4615-9570-6ad3dc1533d8",
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "payload_keys",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "receipt_upload_target",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_receipt": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "receipt_upload_target",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_receipt": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_view_target",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_receipt": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "receipt_view_target",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_receipt": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "receipt_withdraw",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "9497280e-90ae-4639-b44f-b153d3dde90f",
+        "p_receipt": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "receipt_withdraw",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "4e2cc9b0-da0e-432a-b731-461e225e6503",
+        "p_receipt": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_approval_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_from": "2026-11-01",
+        "p_to": "2026-11-01"
+      },
+      "status": 200,
+      "json": {
+        "result": "ok",
+        "approvals": [],
+        "can_approve": true
+      }
+    },
+    {
+      "fn": "report_approval_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_from": "2026-11-01",
+        "p_to": "2026-11-01"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_approve",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_version": 1,
+        "p_note": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_submitted"
+      }
+    },
+    {
+      "fn": "report_approve",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_version": 1,
+        "p_note": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_approve",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_version": 1,
+        "p_note": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_delete",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "2a854e84-4a59-42e0-a9ae-2037b382149c",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "result": "deleted"
+      }
+    },
+    {
+      "fn": "report_delete",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "24afcb2d-9d06-4728-a416-55862fa922bf",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_delete",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "d2ff0cad-305b-4e7f-95fc-8797c370e362",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_link_receipt",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "ee718786-86a6-49c6-be54-d9243f515ac2",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_receipt_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "reason": "report",
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_link_receipt",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "adec13c8-f22b-4d18-bb7c-a38398e42d21",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_receipt_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_link_receipt",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "95ce5438-d14d-4805-b712-212f041d69aa",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_receipt_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "report",
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_from": "2026-10-01",
+        "p_to": "2026-12-31"
+      },
+      "status": 200,
+      "json": {
+        "to": "2026-12-31",
+        "from": "2026-10-01",
+        "result": "ok",
+        "reports": [],
+        "can_delete": true,
+        "fetched_at": "2026-11-19T15:57:51.097377+00:00",
+        "money_visible": true
+      }
+    },
+    {
+      "fn": "report_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_from": "2026-10-01",
+        "p_to": "2026-12-31"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_receipt_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_receipt_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_receipt_list",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_reopen",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "d8132d59-1b70-49eb-b3e1-0899a588c3a4",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_reopen",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "0803754f-8f72-47b8-a182-fa5200fdddf5",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_reopen",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "e8426e5e-1990-4ed2-a563-5220d8217e30",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "d993ee61-c98e-4e7f-8664-541dc8860696",
+        "p_report_id": "22b55db9-a09a-4b3b-97de-c60fd1024d00",
+        "p_base_version": null,
+        "p_payload": {
+          "schedule_id": "2794f3e0-2475-44fa-b45f-bf41ec4371f2",
+          "occ_date": "2026-11-03",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "doc": {
+            "note": "【試験】xtA-mwnqhjtq"
+          }
+        }
+      },
+      "status": 200,
+      "json": {
+        "report": {
+          "id": "c4e449d6-2b90-4629-b134-fec63c99f6fe",
+          "doc": {
+            "note": "【試験】xtA-mwnqhjtq"
+          },
+          "mine": true,
+          "money": {},
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "version": 1,
+          "expenses": [],
+          "occ_date": "2026-11-03",
+          "submitted": false,
+          "created_at": "2026-11-19T15:57:52.54066+00:00",
+          "updated_at": "2026-11-19T15:57:52.54066+00:00",
+          "updated_by": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+          "author_name": "【試験】xtA-mwnqhjtq",
+          "schedule_id": "2794f3e0-2475-44fa-b45f-bf41ec4371f2",
+          "submitted_at": null,
+          "money_visible": true,
+          "author_user_id": "3bed500f-ad68-41d3-a47e-6b5e867c0b15",
+          "submitted_version": null,
+          "submitted_after_edit": false
+        },
+        "result": "saved"
+      }
+    },
+    {
+      "fn": "report_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "2c836b51-77e0-4b24-a1a4-357c570c33e7",
+        "p_report_id": "f08d8276-6731-4d34-831b-9c263a8354d6",
+        "p_base_version": null,
+        "p_payload": {
+          "schedule_id": "88d958eb-b781-477a-81b5-48e567dd5f66",
+          "occ_date": "2026-11-03",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+          "doc": {
+            "note": "【試験】xtB-mwnqhjtq"
+          }
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "91fdf95c-cb66-4aa3-beb7-2776d1726366",
+        "p_report_id": "353dd8b6-336a-40cb-846d-85f95dd78987",
+        "p_base_version": null,
+        "p_payload": {
+          "schedule_id": "88d958eb-b781-477a-81b5-48e567dd5f66",
+          "occ_date": "2026-11-03",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+          "doc": {
+            "note": "【試験】xtB-mwnqhjtq"
+          }
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "schedule_not_found",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "report_submit",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "47e16758-ff5d-465a-af71-629d2db2b30c",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_submit",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "73f7b207-2a24-48dd-96ca-ba855c9a43a7",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_submit",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "74fcebe3-3697-41df-9b12-da17c829a2ce",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "report_unapprove",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_version": 1,
+        "p_reason": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_approved"
+      }
+    },
+    {
+      "fn": "report_unapprove",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_version": 1,
+        "p_reason": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_unapprove",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_version": 1,
+        "p_reason": "x"
+      },
+      "status": 200,
+      "json": {
+        "result": "not_approved"
+      }
+    },
+    {
+      "fn": "report_unlink_receipt",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "dbc4cfa5-8f98-48a4-aa22-f7891e5e6a3b",
+        "p_report_id": "7d01ba63-bf2b-4b6a-8c0e-15461505e5be",
+        "p_receipt_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "result": "unlinked",
+        "already": true,
+        "present": false
+      }
+    },
+    {
+      "fn": "report_unlink_receipt",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "6f5e6980-b7ad-4834-ac74-09ff469368a0",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_receipt_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "forbidden",
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "report_unlink_receipt",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "eb26bba6-a11d-4c06-a5ce-49fbe0d0d08a",
+        "p_report_id": "fc7c2d72-df3f-40c2-a751-6b86f4393c68",
+        "p_receipt_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "result": "unlinked",
+        "already": true,
+        "present": false
+      }
+    },
+    {
+      "fn": "schedule_catalog_search",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_type": "x",
+        "p_query": "x",
+        "p_limit": 1,
+        "p_after_name": "【試験】xtA-mwnqhjtq",
+        "p_after_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "reason": "catalog_type",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_catalog_search",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_type": "x",
+        "p_query": "x",
+        "p_limit": 1,
+        "p_after_name": "【試験】xtB-mwnqhjtq",
+        "p_after_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "schedule_delete",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "d4277d2e-62d0-47f7-b25a-29fdbc95c37c",
+        "p_schedule_id": "2794f3e0-2475-44fa-b45f-bf41ec4371f2",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "reason": "legacy_unconverted",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_delete",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "d5da0297-fd98-4f1a-9b7f-dec266defe5a",
+        "p_schedule_id": "88d958eb-b781-477a-81b5-48e567dd5f66",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "schedule_delete",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "a4a83bc7-a6de-449c-9d1d-10f2f3246525",
+        "p_schedule_id": "88d958eb-b781-477a-81b5-48e567dd5f66",
+        "p_base_version": 1
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "schedule_legacy_repair",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "39e6ee44-1ba7-4337-9ad4-6f06a4f2e301",
+        "p_item_key": "x",
+        "p_raw": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        },
+        "p_expect": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        },
+        "p_input": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "payload_keys",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_legacy_repair",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "a3b174af-da42-473c-9640-3b482cbfc965",
+        "p_item_key": "x",
+        "p_raw": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_expect": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_input": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "payload_keys",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_legacy_repair",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "e962c9f5-4710-42eb-bdb6-3bc01ea1cd08",
+        "p_item_key": "x",
+        "p_raw": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_expect": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_input": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "payload_keys",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_legacy_repair_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "items": [],
+        "sites": [
+          {
+            "id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+            "name": "【試験】xtA-mwnqhjtq-site"
+          }
+        ],
+        "total": 0,
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "schedule_legacy_repair_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "schedule_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_from": "2026-10-01",
+        "p_to": "2026-12-31"
+      },
+      "status": 200,
+      "json": {
+        "to": "2026-12-31",
+        "from": "2026-10-01",
+        "sites": [
+          {
+            "id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+            "name": "【試験】xtA-mwnqhjtq-site",
+            "status": "lead",
+            "client_id": null
+          }
+        ],
+        "result": "ok",
+        "clients": [],
+        "workers": [
+          {
+            "id": "6140c8c7-bb4f-4298-a99f-44a435cf7b85",
+            "name": "【試験】xtA-mwnqhjtq"
+          }
+        ],
+        "migration": {
+          "completed": false,
+          "has_source": false,
+          "unconverted_in_range": 1
+        },
+        "schedules": [],
+        "fetched_at": "2026-11-19T15:57:55.389576+00:00",
+        "review_count": 0,
+        "review_allowed": true
+      }
+    },
+    {
+      "fn": "schedule_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_from": "2026-10-01",
+        "p_to": "2026-12-31"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "schedule_review_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "items": [],
+        "total": 0,
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "schedule_review_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "schedule_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "50b93f29-fdd7-4bb8-aea2-1d125f7961a3",
+        "p_schedule_id": "953d8665-c169-4d46-b00b-e2c406a3b7d3",
+        "p_base_version": null,
+        "p_payload": {
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "start_date": "2026-11-03",
+          "end_date": "2026-11-03",
+          "content": "【試験】xtA-mwnqhjtq",
+          "resource_changes": [
+            {
+              "op": "add",
+              "type": "worker",
+              "resolved_id": "6140c8c7-bb4f-4298-a99f-44a435cf7b85",
+              "name": "【試験】xtA-mwnqhjtq"
+            }
+          ]
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "saved",
+        "schedule": {
+          "id": "fb560e0c-cb83-4d09-8e48-f0eecd385ab0",
+          "source": "app",
+          "status": "Active",
+          "content": "【試験】xtA-mwnqhjtq",
+          "deleted": false,
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605",
+          "version": 1,
+          "end_date": "2026-11-03",
+          "legacy_id": null,
+          "resources": [
+            {
+              "id": "4b2bcb4a-f570-47ef-aa07-d84275a83462",
+              "qty": null,
+              "name": "【試験】xtA-mwnqhjtq",
+              "type": "worker",
+              "unit": null,
+              "resolved_id": "6140c8c7-bb4f-4298-a99f-44a435cf7b85",
+              "resource_id": null
+            }
+          ],
+          "site_name": "【試験】xtA-mwnqhjtq-site",
+          "start_date": "2026-11-03",
+          "updated_at": "2026-11-19T15:57:55.835961+00:00",
+          "legacy_notes": []
+        }
+      }
+    },
+    {
+      "fn": "schedule_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "f4b14a4b-345e-4219-acbd-16d1b593960c",
+        "p_schedule_id": "7cd02676-284d-4d0e-8c9d-e0c2181d2c91",
+        "p_base_version": null,
+        "p_payload": {
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+          "start_date": "2026-11-03",
+          "end_date": "2026-11-03",
+          "content": "【試験】xtB-mwnqhjtq",
+          "resource_changes": [
+            {
+              "op": "add",
+              "type": "worker",
+              "resolved_id": "8ada79b2-ad8e-4f69-9129-5f6e83cc849f",
+              "name": "【試験】xtB-mwnqhjtq"
+            }
+          ]
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "schedule_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "3bdd658a-7b93-4b95-a2c2-9ea63136602b",
+        "p_schedule_id": "b13421f8-011c-45c4-8e58-a686d9b4f929",
+        "p_base_version": null,
+        "p_payload": {
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09",
+          "start_date": "2026-11-03",
+          "end_date": "2026-11-03",
+          "content": "【試験】xtB-mwnqhjtq",
+          "resource_changes": [
+            {
+              "op": "add",
+              "type": "worker",
+              "resolved_id": "8ada79b2-ad8e-4f69-9129-5f6e83cc849f",
+              "name": "【試験】xtB-mwnqhjtq"
+            }
+          ]
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "site",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_save_imported",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "ccbacc11-e305-476a-af14-feeaaab44a35",
+        "p_schedule_id": "2794f3e0-2475-44fa-b45f-bf41ec4371f2",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        },
+        "p_app": "x",
+        "p_source": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea"
+      },
+      "status": 200,
+      "json": {
+        "reason": "args",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_save_imported",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_request": "3ff337ee-d282-4b88-9df0-3ead26334e20",
+        "p_schedule_id": "88d958eb-b781-477a-81b5-48e567dd5f66",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_app": "x",
+        "p_source": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "args",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_save_imported",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_request": "1d90fca2-49a7-441e-b454-775de885fae9",
+        "p_schedule_id": "88d958eb-b781-477a-81b5-48e567dd5f66",
+        "p_base_version": 1,
+        "p_payload": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        },
+        "p_app": "x",
+        "p_source": "6ea96f24-262f-49d8-a776-fc374d39e6e7"
+      },
+      "status": 200,
+      "json": {
+        "reason": "args",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "schedule_sync_state",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "at": "2026-11-19T15:57:56.352846+00:00",
+        "rev": "11",
+        "result": "ok",
+        "notes_ok": true
+      }
+    },
+    {
+      "fn": "schedule_sync_state",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "session_alive",
+      "mode": "control",
+      "body": {},
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "session_verified",
+      "mode": "control",
+      "body": {},
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "site_library_can_read",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": true
+    },
+    {
+      "fn": "site_library_can_read",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": false
+    },
+    {
+      "fn": "site_library_confirm_upload",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_input": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 400,
+      "json": {
+        "code": "P0001",
+        "details": null,
+        "hint": null,
+        "message": "document_required"
+      }
+    },
+    {
+      "fn": "site_library_confirm_upload",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_input": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 400,
+      "json": {
+        "code": "P0001",
+        "details": null,
+        "hint": null,
+        "message": "document_required"
+      }
+    },
+    {
+      "fn": "site_library_confirm_upload",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_input": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 400,
+      "json": {
+        "code": "P0001",
+        "details": null,
+        "hint": null,
+        "message": "document_required"
+      }
+    },
+    {
+      "fn": "site_library_rpc",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_action": "x",
+        "p_input": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "library_disabled"
+      }
+    },
+    {
+      "fn": "site_library_rpc",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_action": "x",
+        "p_input": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "forbidden"
+      }
+    },
+    {
+      "fn": "site_library_rpc",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_action": "x",
+        "p_input": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 403,
+      "json": {
+        "code": "42501",
+        "details": null,
+        "hint": null,
+        "message": "library_disabled"
+      }
+    },
+    {
+      "fn": "site_span_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "spans": [
+          {
+            "end": "2026-11-03",
+            "count": 1,
+            "start": "2026-11-03",
+            "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+          }
+        ],
+        "result": "ok",
+        "fetched_at": "2026-11-19T15:57:57.212606+00:00"
+      }
+    },
+    {
+      "fn": "site_span_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "trade_master_hide",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_base_version": 1,
+        "p_hidden": false
+      },
+      "status": 200,
+      "json": {
+        "result": "not_found"
+      }
+    },
+    {
+      "fn": "trade_master_hide",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1,
+        "p_hidden": false
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "trade_master_list",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_include_hidden": false
+      },
+      "status": 200,
+      "json": {
+        "items": [],
+        "result": "ok",
+        "money_visible": true
+      }
+    },
+    {
+      "fn": "trade_master_list",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_include_hidden": false
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "trade_master_save",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_id": "7f797eef-0d70-4b1a-95ea-4cf76b74ebea",
+        "p_base_version": 1,
+        "p_item": {
+          "title": "【試験】xtA-mwnqhjtq",
+          "site_id": "b5fc8c2d-4ac2-4aca-a512-ac5288005605"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "trade_master_save",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1,
+        "p_item": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "trade_master_save",
+      "mode": "idB",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e",
+        "p_id": "6ea96f24-262f-49d8-a776-fc374d39e6e7",
+        "p_base_version": 1,
+        "p_item": {
+          "title": "【試験】xtB-mwnqhjtq",
+          "site_id": "ed9e80ef-285a-4afa-b869-e2f2bfdffd09"
+        }
+      },
+      "status": 200,
+      "json": {
+        "reason": "key:title",
+        "result": "invalid"
+      }
+    },
+    {
+      "fn": "ukerunja_import_dupes",
+      "mode": "control",
+      "body": {
+        "p_tenant": "c432eac4-34e5-451d-afd3-1898a05a3f6e"
+      },
+      "status": 200,
+      "json": {
+        "dupes": [],
+        "result": "ok"
+      }
+    },
+    {
+      "fn": "ukerunja_import_dupes",
+      "mode": "tenantB",
+      "body": {
+        "p_tenant": "91234cf7-9ca5-4298-a878-c6e0ed9a809f"
+      },
+      "status": 200,
+      "json": {
+        "result": "forbidden"
+      }
+    },
+    {
+      "fn": "select business_partners",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select catalog_items",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select cost_plan_lines",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select daily_report_lines",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select daily_reports",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select estimate_lines",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select estimates",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select invites",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select kotae_consents",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select kotae_knowledge",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select kotae_tenant_settings",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select migration_issues",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select partner_contacts",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select schedule_resources",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select schedules",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select site_contract_items",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select site_pipeline",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select sites",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select tenant_memberships",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select tenants",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select worker_private",
+      "status": 200,
+      "json": []
+    },
+    {
+      "fn": "select workers",
+      "status": 200,
+      "json": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+【指示ID YOTEI-OPS-20261118 / X-13 / 実施順 2・6 の実行受入 第 6 回 / 呼出スキル ai-coordinator 2026-10-13-v1】
+あなたは Codex。X-12 の「無料試用開始前に残る作業 5 件」と候補 #1 残 4・#2(A) 残 3 への対応を再点検する。製品コードは編集しない。本番・手元 DB に接続しない。日本語。先頭に判定 3 つ（①全体試験 r9＋役割横断 r3＋再送 ②候補 #1 ③候補 #2(A)）、候補ごとの「本番適用前に残る条件」（最大 5 件・無ければ「なし」）、①が無料試用開始前の水準に達したかの明言と、達していなければ残りを優先順に最大 5 件。
+## 今回の変更点（手元のみ・11-20 05〜06 時）
+1. 全体試験 r9 tests/xtenant-check.cjs（X-12 の 1・2・5）: 直接操作（SELECT/PATCH/DELETE）にも A/B の前後 snapshot／試行記録 app_join_attempts は**行単位**で比較し、許容は「join_code_check・join_request_create で呼出者本人の行が増えた分」だけ（既存行の変更・削除、他人の行、他 RPC での増加は CHANGED）／by-design を限定: join_code_check は応答に含まれる B 情報が「B の tenant_id と会社名」だけの時に限り（それ以外の B の ID が混ざれば LEAK）、join_request_create は「B に本人の pending 申請 1 行＋開示 1 行が増え、他の行が変わらない」時に限り／idB の A 比較の除外は *_requests 表だけ（master_change_log・schedule_sync_rev も比較）／idB・mix で B の ID を渡した結果の not_found・invalid・not_approved 等は「対象なしの期待どおりの拒否」= deny-expected に分類（CHECK とは区別）／引数が p_tenant と boolean/text だけの RPC は generic 入力が正しい入力なので専用扱い／company_share_accept の app_version を許可文字に。**結果 out/xtenant-result-r9.json/.md: 298 結果・LEAK/CHANGED/ERROR 0・deny-expected 37・by-design 5・未検証 3（join_request_cancel tenantB の not_found＝A が B の申請を取り消そうとして対象なし、schedule_legacy_repair 2 件＝移行専用ツールで generic のまま）・正常対照 86/88（残 2: join_request_create は本人が会員なので invalid_code、schedule_legacy_repair）・必須対照 64/65**。
+2. 役割横断 r3 tests/roles-check.cjs（X-12 の 3）: 全呼出者に会社共有同意と領収書同意、資料庫を有効に → receipt_list と site_library_rpc(list) に期待値（can_write_business／site_library_can_read）を付けた。各呼出しの前後で自社・他社の表別 md5 を取り「拒否時の自社変化」「他社の変化」「応答に他社 ID」を検査。**結果 out/roles-result: 23 RPC×12 呼出者＝276 呼出、期待値あり 276 件すべて一致、拒否時の副作用 0、他社の変化 0、他社 ID の混入 0**。
+3. 再送試験 tests/replay-check.cjs（X-12 の 4）: schedule_save・report_save・master_save・receipt_reserve で (1) 同一受付番号＋同内容の再送＝同じ応答で行不変 (2) 同一受付番号＋別内容＝request_reused で行不変 (3) 所属 inactive 後＝forbidden (4) 会社 suspended 後＝forbidden (5) 降格後に同じ受付番号で再送＝forbidden（記録済み結果を返さない） (6) セッション削除後に同じ受付番号で再送＝forbidden。**結果 out/replay-result: 12 ケースすべて合格**。ロック待ち中の失効は未実施（同時実行の試験が要る）。
+4. 候補 #1（X-12 ②）: 領収書 r4 tests/receipt-expire-check.cjs → 全ケースに snapshot 本体（A/B/R の前後）、依存 20 関数（lock・hold・gate・認可・session・auth.uid/jwt）の md5・所有者・secdef・proconfig・proacl を out/receipt-post.json の definitions に同梱。修正前（本番定義）: ケース 1 の 4 RPC のみ不合格、修正後: 9 ケース合格。docs/10 §1 を会社・行・列が分かる行証拠と中止基準（17 関数 md5 の一致）に訂正。
+5. 候補 #2(A)（X-12 ③）: 同一の本番相当 ACL（列権限込み）・同一版で全体試験 r8 の (A) 前→後ペア out/xtenant-result-r8-beforeA/afterA（差は直接 PATCH/DELETE の sites・schedules・workers が RLS 拒否→権限拒否になった 12 行だけ、RPC と対照は同一）／復旧 SQL の生成器 tests/gen-restore-sql.cjs（適用直前の relacl から grantor・grant option 込みで生成）と手元での検証（(A)→生成した復旧 SQL→relacl 完全一致）fix-candidates/02_restore_generated_from_local.sql／docs/10 §2-5 に当日の手順。
+6. ハッシュ out/HASHES_20261120.txt（9 ファイル）。
+## 読むもの
+answers/CODEX_X-12_受入第5回.md、上記、claude/docs/10、claude/evidence_20261119/local_apply/03_*・04_*・05_*。
+## 点検
+1. X-12 の 5 作業の到達点（1 件ずつ）。by-design の限定方法と deny-expected の分類は妥当か。無料試用開始前の水準に達したか。達していなければ残りを優先順に最大 5 件（各 1 行）。
+2. 候補 #1: 残 4 条件の到達点。本番適用前に残る条件（最大 5 件・無ければ「なし」）。
+3. 候補 #2(A): 残 3 条件の到達点。本番適用前に残る条件（最大 5 件・無ければ「なし」）。

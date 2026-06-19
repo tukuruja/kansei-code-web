@@ -1,0 +1,8 @@
+PRE_EXIT=1
+tenants left: 0
+test users left: 0
+r7-applied
+md5 == after_r7
+POST_EXIT=0
+tenants left: 0
+test users left: 0
