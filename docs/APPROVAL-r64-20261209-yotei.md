@@ -1,6 +1,30 @@
 # 承認のお願い: Web r64（90 点未満の直し＋AI 書き出しの掃除）の本番反映（2026-12-09 作成・12-10 u12 に更新・Claude Code）
 
-> まだ本番には出していません。本番は r63n（12-09 19:26・dpl_Efs55HwgjrGqPXD2KAffFMyDSDVh）のままです。出すのは、本人が版を指定して承認した後だけです。
+> 【12-11 更新・この下の「結果（12-11 本番反映）」節が最新です】以下の本文の「まだ本番には出していません／本番は r63n のまま」は 12-11 13:27 以前の記述で、現在は古い。現在の本番は u19M（index 1e8c14af8cbb）。
+
+## 結果（12-11 13:27 本番反映・yotei-audit セッションが独立検証して記録）
+
+- **本番に出した版**: u19M（f19M・index 先頭12字 1e8c14af8cbb）。実行は別会話（Claude Code セッション 9208a93b・Projects/kansei-code-web）。このセッション（yotei-audit）はデプロイ自体は実行していない。
+- **デプロイ**: dpl_27EyQ4h9MD4EhbLNZytyua6cUoaK（READY・target production・alias yotei-tsukurunja-app.vercel.app）。本番は r63n → u19M に更新。ログ deploy-r64.log / r64-logs/deploy-prod-u19M.out（stage == R64_STAGE_SHA256 で照合後に deploy）。
+- **本人の承認（この反映の根拠）**: prompts/prompt_20261211_1100_r64u19_自走.md の条件付き事前承認（「完成にする」「条件がそろったら聞かずに本番へ＝お願いします」）。版名の再指定は不要という読み方に基づく。
+- **独立検証（yotei-audit・すべて read-only）**:
+  - 11 ファイル照合（live vs stage-r64）: 全一致（index.html・PACKAGE-MANIFEST.json・sw.js・ledger-ui.js・ledger-calc.js・ledger-bank.js・calendar-zoom.js・board-pipeline.js・ai-export.js・company-calendar.js・shared/login-entry.js）。
+  - feature-config.js 9af4307c8974（COMPANY_BIZ 無効のまま）。
+  - 本番 SW 試験 3/3 PASS（登録 scope /shared/・CacheStorage tkr-app-r64-1e8c14af8cbb 65件・index 有・電波なしで帯表示）。out/R64_PROD_SW.json。
+  - 本番ヘッダー試験 ALL_R64_PROD_HDR 53/53 PASS。r64-logs/deploy-prod-u19M.out。
+  - **NG・DIFF 0。**
+- **出す条件の確認**:
+  - 正式採点 3 社平均 90.13（ChatGPT 90.70／Gemini 87.93／Genspark 91.77・r47-eval/scores/r64u19NMtc）≥ 90。
+  - Codex u19b-3（codex-grok/out/codex-result-r64u19b-3.md）: u19M rev2 **条件付き合格・新規差し戻し 0**。
+- **戻すコマンド（必要時・NG は未検出）**: `bash deploy-cand-r63.sh r63` → r63n（index fe8e3385c6c7）。
+- **不確実・確定待ち（推測で埋めない）**:
+  1. Codex は「条件付き」＝本人判断の例外（S07 の重なり 1→2・配置表 D3 コントラストの引換え 0.834→0.860・狭幅で 2 タップのまま）の公開前確定が未了。
+  2. Codex は本命 u19N を先に・u19M は別便を示唆したが、反映は u19M（u19N を内包）。
+  3. 採点パック r64u19Mtc と反映版 1e8c14af8cbb の対応（見た目変更後の採点整合）は未独立確認。
+  4. Grok（こうすけ）の本番実機確認は未確認。
+  5. 「残り（r65 の候補）」への未反映の直し・採点残りの移動は、駆動側が u20 系へ進んだまま 17:04 以降停止しており未完了。
+- **状態の言葉**: 本番反映済み・本人の実機確認待ち。
+
 
 ## 条件付きの事前承認（2026-12-11 09 時台・本人・クラウドの会話で受けた）
 - **本人の答え（原文のまま）**:
