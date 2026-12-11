@@ -1,8 +1,22 @@
 # 承認のお願い: Web r64（90 点未満の直し＋AI 書き出しの掃除）の本番反映（2026-12-09 作成・12-10 u12 に更新・Claude Code）
 
-> 【12-11 更新・この下の「結果（12-11 本番反映）」節が最新です】以下の本文の「まだ本番には出していません／本番は r63n のまま」は 12-11 13:27 以前の記述で、現在は古い。現在の本番は u19M（index 1e8c14af8cbb）。
+> 【12-11 更新・この下の「結果」節が最新です】以下の本文の「まだ本番には出していません／本番は r63n のまま」は古い。**現在の本番は u20c（index 0aab5bb78f7b・20:48 反映）。** 経緯: r63n → u19M（13:27）→ u20c（20:48）。
 
-## 結果（12-11 13:27 本番反映・yotei-audit セッションが独立検証して記録）
+## 結果2（12-11 20:48 本番反映・u20c・yotei-audit セッションが独立検証して記録）
+
+- **現在の本番**: u20c（index 先頭12字 0aab5bb78f7b・SW face1482fb7d）。u19M（13:27）の後続。実行は別会話 9208a93b、このセッション（yotei-audit）はデプロイ本体は未実行。記録 r64-logs/deploy-prod-u20c.out。
+- **独立検証（read-only）**: 11 ファイル照合 全一致（index/PACKAGE-MANIFEST/sw/ledger-ui/calc/bank/calendar-zoom/board-pipeline/ai-export/company-calendar/shared-login-entry）。feature-config.js 9af4307c8974（COMPANY_BIZ 無効）。本番 SW 3/3 PASS（CacheStorage tkr-app-r64-0aab5bb78f7b 65件・index 有・オフライン帯）。ヘッダー ALL_R64_PROD_HDR 53/53。**NG・DIFF 0**。131 固定一覧 SHA 一致（R64_STAGE_SHA256.r64u20c-pin.txt）。
+- **Codex u20c-1（codex-grok/out/codex-result-r64u20c-1.md）**: 条件付き合格・製品差分に P1・P2 なし。金額/数量計算・印刷/PDF/Excel/freee/銀行様式の言葉に変更なし。見積金額は u19M 一致。
+- **⚠ 公開前条件のうち未達・不確実（Codex 指摘・18:43 JST 時点）**:
+  1. **全回帰・パックの完了が「未確認」**（run-u20c.summary.txt）。
+  2. 専用試験 15/16（A11 のみ失敗＝Codex は試験側の確認先の不備と判定・製品バグではない）。
+  3. **u20c は u20b 比で「守りの処理・説明文が消失」**（index 差は getDB と `?v=` の 2 行のみと Codex）＝要確認。
+  4. **u20c 専用の正式採点（3 社×3 回≥90）が r47-eval/scores に無い**。u19M の 90.13 を引き継げるかの整合記録も未確認。
+  5. 特殊状態の独立確認は Codex も未確認。Grok 実機確認 未実施。
+- 戻すコマンド（必要時・NG 未検出）: `bash deploy-cand-r63.sh r63` → r63n（fe8e3385c6c7）。
+- 状態の言葉: 本番反映済み（u20c）・本人の実機確認待ち。**u20c は機能試験は通過したが、採点・全回帰/パックの完了確認が記録上まだ揃っていない反映である点に注意。**
+
+## 結果（12-11 13:27 本番反映・u19M・yotei-audit セッションが独立検証して記録）
 
 - **本番に出した版**: u19M（f19M・index 先頭12字 1e8c14af8cbb）。実行は別会話（Claude Code セッション 9208a93b・Projects/kansei-code-web）。このセッション（yotei-audit）はデプロイ自体は実行していない。
 - **デプロイ**: dpl_27EyQ4h9MD4EhbLNZytyua6cUoaK（READY・target production・alias yotei-tsukurunja-app.vercel.app）。本番は r63n → u19M に更新。ログ deploy-r64.log / r64-logs/deploy-prod-u19M.out（stage == R64_STAGE_SHA256 で照合後に deploy）。
