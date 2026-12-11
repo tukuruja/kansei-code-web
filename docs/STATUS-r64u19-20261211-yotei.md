@@ -24,3 +24,11 @@
 
 ## 5. 12-10 以降の各 AI 使用回数（記録から数えた範囲・版ごと上限内かは統括記録側で確認・内訳不確実）
 - Codex（u15〜u19 の結果ファイル）11 件／3社採点（scores r64u15 以降のフォルダ）12 件／Grok 記録 2 件。
+
+## 6. 本番反映（12-11 13:27・別会話 9208a93b が実行・この yotei-audit セッションが独立検証・追記 13:4x）
+- 反映版: u19M（f19M・index 先頭12字 1e8c14af8cbb）。deploy dpl_27EyQ4h9MD4EhbLNZytyua6cUoaK（READY・production・alias yotei-tsukurunja-app）。本番は r63n→u19M に更新。
+- 独立照合（live vs stage-r64）: 11 ファイル全一致（index/PACKAGE-MANIFEST/sw/ledger-ui/calc/bank/calendar-zoom/board-pipeline/ai-export/company-calendar/shared-login-entry）。feature-config.js 9af4307c8974（COMPANY_BIZ 無効のまま）。
+- 本番試験: SW 3/3 PASS（CacheStorage tkr-app-r64-1e8c14af8cbb・65 件・index 有・オフライン帯表示）／ヘッダー ALL_R64_PROD_HDR 53/53。NG・DIFF 0。
+- 条件: 正式採点 3 社平均 90.13（ChatGPT 90.70／Gemini 87.93／Genspark 91.77）≥90。Codex u19b-3 = u19M rev2 条件付き合格・新規差し戻し 0。
+- 残る注意（不確実・駆動側/本人の確定待ち）: ① Codex の条件＝本人判断の例外（S07 重なり 1→2・D3 コントラストの引換え・狭幅 2 タップ）の公開前確定が未了。② Codex は本命 u19N を先に・u19M は別便を示唆したが、駆動側は u19M（u19N 含む）を反映。③ 採点パック r64u19Mtc と反映版 1e8c14af8cbb の対応は未独立確認。④ 承認書への「結果」節の push は駆動側がまだ（完了定義#2/#4）。
+- 戻すコマンド（必要時・駆動側の責務・NG は未検出）: bash deploy-cand-r63.sh r63（→ r63n fe8e3385c6c7）。
