@@ -1,0 +1,16 @@
+anon DELETE 85
+anon INSERT 85
+anon MAINTAIN 85
+anon REFERENCES 85
+anon SELECT 85
+anon TRIGGER 85
+anon TRUNCATE 85
+anon UPDATE 85
+authenticated DELETE 66
+authenticated INSERT 66
+authenticated MAINTAIN 85
+authenticated REFERENCES 66
+authenticated SELECT 85
+authenticated TRIGGER 66
+authenticated TRUNCATE 66
+authenticated UPDATE 66
