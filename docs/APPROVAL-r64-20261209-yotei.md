@@ -2,6 +2,20 @@
 
 > まだ本番には出していません。本番は r63n（12-09 19:26・dpl_Efs55HwgjrGqPXD2KAffFMyDSDVh）のままです。出すのは、本人が版を指定して承認した後だけです。
 
+## 12-11 の確認（クラウドの Claude Code・読むだけ・何も変えていない）
+- **Mac にはつなげなかった**: Remote Control の一覧が今回も 0 件（使えない物の一覧も 0 件）。/Users/akimoto/yotei-audit-r40-20261201 へは移れていない。
+- **確かめられなかった物（不確実・推測で埋めない）**:
+  - Mac 側の承認書の写し（同じ名前の最新）。比べられないので、この文書（リポジトリの版・ced5b54・12-09 22:54 UTC＝12-10 07:54 JST の記録）を仮の正とした。Mac の写しの方が新しい可能性はある。
+  - codex-grok/out/ の u15・u16 の Codex の結果の有無（リポジトリの記録は codex-result-r64u14-1.md＝条件付き・差し戻し 0 まで）。
+  - r64-logs/ の run11（u14）以降の summary の有無と結果（リポジトリの記録は run10＝u13 で出す条件を満たした、まで）。
+  - r47-eval/scores/ の r64u16 の採点の有無（リポジトリの記録は r64u15t＝89.46 点・u16 を作る統括の決定まで）。
+- **本番の確かめ（Vercel・yotei-tsukurunja-app）**:
+  - production の最新は dpl_Efs55HwgjrGqPXD2KAffFMyDSDVh（READY）。yotei-tsukurunja-app.vercel.app はこの版に付いている。ファイルは 131 件。
+  - 静的アプリは /shared/ の下（ルートの / は React の入口で別物）。`?nocache=` を付けて取った SHA-256 の先頭 12 字: index.html fe8e3385c6c7・sw.js fb73742e9bf5・ai-export.js a3d48e4807ff・company-calendar.js 7807f772b5c4・ledger-ui.js 27f98e41d2b9・shared/login-entry.js 6be373430d64・feature-config.js 9af4307c8974。r63n の記録（APPROVAL-r63n-r63q-20261209-yotei.md）と一致 → **本番は r63n のまま**。
+  - 参考（記録に先頭 12 字が無いので一致は未確認）: PACKAGE-MANIFEST.json 69d61609d439・calendar-zoom.js 9051b2470c6e・ledger-calc.js 43bc9191af6b・ledger-bank.js d5bae52677e0・board-pipeline.js 16f568a6688a。
+- **本人の判断（12-11）**: **C＝Mac をつないでから、上の 4 点を確かめて A（r64u13 を出す）／B（r64u16 を作って採点を続ける）を決める。** A も B も今は決めていない。本番への反映はしていない。
+- 次の一手: Mac の Claude アプリ（設定 → Claude Code → Remote Control）で /Users/akimoto/yotei-audit-r40-20261201 を一覧に出す → 4 点を確かめてこの節に書き足す → A／B を本人に聞く。
+
 ## 今の状態（12-10 更新）
 - 出す候補の版: **r64u13**（12-10・統括の決定）。
   - index.html fd076f04f851・sw.js 0e0311f51866・company-calendar.js a04b2984c7e5・calendar-zoom.js 56bb9dee0ef3・ai-export.js d61449d31e06・131 ファイル。
