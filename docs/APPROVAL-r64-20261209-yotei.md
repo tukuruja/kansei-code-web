@@ -14,6 +14,7 @@
   - 静的アプリは /shared/ の下（ルートの / は React の入口で別物）。`?nocache=` を付けて取った SHA-256 の先頭 12 字: index.html fe8e3385c6c7・sw.js fb73742e9bf5・ai-export.js a3d48e4807ff・company-calendar.js 7807f772b5c4・ledger-ui.js 27f98e41d2b9・shared/login-entry.js 6be373430d64・feature-config.js 9af4307c8974。r63n の記録（APPROVAL-r63n-r63q-20261209-yotei.md）と一致 → **本番は r63n のまま**。
   - 参考（記録に先頭 12 字が無いので一致は未確認）: PACKAGE-MANIFEST.json 69d61609d439・calendar-zoom.js 9051b2470c6e・ledger-calc.js 43bc9191af6b・ledger-bank.js d5bae52677e0・board-pipeline.js 16f568a6688a。
 - **本人の判断（12-11）**: **C＝Mac をつないでから、上の 4 点を確かめて A（r64u13 を出す）／B（r64u16 を作って採点を続ける）を決める。** A も B も今は決めていない。本番への反映はしていない。
+- **12-11 の 2 回目の確認（クラウド・読むだけ）**: Remote Control の一覧は今回も 0 件（本人は「追加した」と連絡したが、こちらの一覧には出ていない・原因は不確実）。4 点は今回も確かめられていない。確かめられた事: Vercel の production の最新は今も dpl_Efs55HwgjrGqPXD2KAffFMyDSDVh（r63n・READY）で、その後の production の反映は無い。GitHub の tukuruja/yoteihyo-app の最後の push は 12-09 10:28 UTC（r63n の本番の写しの時刻）で、それより後の push は無い。**本人の判断（質問への答え）: もう一度 C＝4 点を確かめてから A／B を決める。** 本番への反映はしていない。
 - 次の一手: Mac の Claude アプリ（設定 → Claude Code → Remote Control）で /Users/akimoto/yotei-audit-r40-20261201 を一覧に出す → 4 点を確かめてこの節に書き足す → A／B を本人に聞く。
 
 ## 今の状態（12-10 更新）
