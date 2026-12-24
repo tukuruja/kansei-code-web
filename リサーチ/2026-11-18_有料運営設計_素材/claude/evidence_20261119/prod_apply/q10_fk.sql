@@ -1,0 +1,4 @@
+select 'col' as kind, 'site_pipeline.estimate_id '||data_type||' nullable='||is_nullable as val from information_schema.columns where table_schema='public' and table_name='site_pipeline' and column_name='estimate_id'
+union all select 'fk', conrelid::regclass::text||' '||conname||' '||pg_get_constraintdef(oid) from pg_constraint where connamespace='public'::regnamespace and contype='f' and conrelid::regclass::text in ('site_pipeline','site_documents','site_file_versions','app_cost_sheets','app_ledger_sites')
+union all select 'fk_count_public', count(*)::text from pg_constraint where connamespace='public'::regnamespace and contype='f'
+union all select 'fk_composite_tenant', count(*)::text from pg_constraint where connamespace='public'::regnamespace and contype='f' and pg_get_constraintdef(oid) like 'FOREIGN KEY (tenant_id,%';

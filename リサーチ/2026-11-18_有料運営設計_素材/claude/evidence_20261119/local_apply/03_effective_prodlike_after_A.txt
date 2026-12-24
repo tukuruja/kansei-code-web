@@ -1,0 +1,16 @@
+anon DELETE 0
+anon INSERT 0
+anon MAINTAIN 0
+anon REFERENCES 0
+anon SELECT 0
+anon TRIGGER 0
+anon TRUNCATE 0
+anon UPDATE 0
+authenticated DELETE 0
+authenticated INSERT 0
+authenticated MAINTAIN 0
+authenticated REFERENCES 0
+authenticated SELECT 17
+authenticated TRIGGER 0
+authenticated TRUNCATE 0
+authenticated UPDATE 0

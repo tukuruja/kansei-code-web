@@ -1,0 +1,10 @@
+md5 == prod_original
+PRE_EXIT=1
+test users left: 0
+md5 == after_r7 (comment-fixed file)
+POST_EXIT=0
+test users left: 0
+REPLAY_EXIT=0
+test users left: 0
+XT_EXIT=2
+test users left: 0

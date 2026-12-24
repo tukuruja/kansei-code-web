@@ -1,0 +1,257 @@
+kind	name	flag	detail
+B	receipt-images	false	
+B	site-library	false	
+F	app_approval_json(a app_report_approvals)	true	
+F	app_cost_sheet_json(c app_cost_sheets)	true	
+F	app_dekidaka_frozen_error(p_old jsonb, p_new jsonb)	true	
+F	app_estimate_json(e app_estimates)	true	
+F	app_join_allowed(p_tenant uuid, p_user uuid)	true	
+F	app_join_enabled()	true	
+F	app_juchu_error(p_tenant uuid, p_site uuid, j jsonb)	true	
+F	app_ledger_bank_json(c app_ledger_bank)	true	
+F	app_ledger_date_ok(t text)	false	
+F	app_ledger_monthly_error(m jsonb)	true	
+F	app_ledger_settings_json(c app_ledger_settings)	true	
+F	app_link_worker(p_tenant uuid, p_user uuid, p_worker uuid)	true	
+F	app_money_admin(p_tenant uuid, p_write boolean)	true	
+F	app_pilot_bind_session(p_user uuid, p_session uuid, p_note text)	true	
+F	app_receipt_clean(t text)	false	
+F	app_receipt_confirmed_error(c jsonb)	false	
+F	app_receipt_expire(p_tenant uuid)	true	
+F	app_receipt_expire_one(p_tenant uuid, p_receipt uuid)	true	
+F	app_receipt_gate(p_tenant uuid)	true	
+F	app_receipt_gate_base(p_tenant uuid)	true	
+F	app_receipt_hold_member(p_tenant uuid)	true	
+F	app_receipt_json(r app_receipts, p_admin boolean)	true	
+F	app_receipt_lock_ctx(p_tenant uuid)	true	
+F	app_receipt_norm(t text)	false	
+F	app_receipt_yen_ok(v jsonb, allow_negative boolean)	false	
+F	app_report_depth_ok(v jsonb, n integer)	false	
+F	app_report_doc_error(d jsonb)	false	
+F	app_report_expense_error(a jsonb)	false	
+F	app_report_expense_owner_error(p_old jsonb, p_new jsonb, p_admin boolean)	false	
+F	app_report_hold_member(p_tenant uuid)	true	
+F	app_report_is_money_key(k text)	false	
+F	app_report_json(r app_reports, p_admin boolean)	true	
+F	app_report_link_current(p_tenant uuid, p_report_id uuid, p_receipt_id uuid, p_admin boolean)	true	
+F	app_report_lock(p_tenant uuid, p_id uuid)	true	
+F	app_report_merge_expenses(p_old jsonb, p_new jsonb, p_admin boolean)	false	
+F	app_report_payload_error(p_tenant uuid, p jsonb)	true	
+F	app_report_request_prior(p_tenant uuid, p_request uuid, p_hash text, p_need_money boolean)	true	
+F	app_report_request_record(p_tenant uuid, p_request uuid, p_op text, p_id uuid, p_hash text, p_result jsonb)	true	
+F	app_report_session_fresh()	true	authenticated:EXECUTE
+F	app_report_strip_money(d jsonb)	false	
+F	app_report_strip_money_v(v jsonb)	false	
+F	app_session_life_ms(p_policy text)	false	
+F	app_session_life_pilot_guard()	false	
+F	app_session_life_policy(p_user uuid, p_session uuid, p_created timestamp with time zone)	true	
+F	app_session_within_life()	true	
+F	app_site_ok(p_tenant uuid, p_site uuid)	true	
+F	app_trade_json(t app_trade_master, p_money boolean)	true	
+F	auth_user_id_for_email(p_email text)	true	
+F	can_view_business(t uuid)	true	authenticated:EXECUTE
+F	can_view_money(t uuid)	true	authenticated:EXECUTE
+F	can_view_wages(t uuid)	true	authenticated:EXECUTE
+F	can_write_business(t uuid)	true	authenticated:EXECUTE
+F	company_share_accept(p_tenant uuid, p_version text, p_document_sha256 text, p_app_version text)	true	authenticated:EXECUTE
+F	company_share_known_doc(p_version text, p_document_sha256 text)	false	
+F	company_share_status(p_tenant uuid)	true	authenticated:EXECUTE
+F	company_share_status_v2(p_tenant uuid, p_version text)	true	authenticated:EXECUTE
+F	consume_invite(p_token_hash text)	true	
+F	cost_sheet_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	cost_sheet_save(p_tenant uuid, p_site uuid, p_base_version integer, p_payload jsonb)	true	authenticated:EXECUTE
+F	deactivate_member(p_tenant uuid, p_user uuid)	true	authenticated:EXECUTE
+F	estimate_delete(p_tenant uuid, p_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	estimate_list(p_tenant uuid, p_site uuid)	true	authenticated:EXECUTE
+F	estimate_save(p_tenant uuid, p_id uuid, p_base_version integer, p_payload jsonb)	true	authenticated:EXECUTE
+F	extensions_digest(p jsonb)	false	
+F	forbid_tenant_change()	false	authenticated:EXECUTE,anon:EXECUTE,PUBLIC:EXECUTE
+F	geo_usage_increment(p_tenant_id uuid, p_user_id uuid, p_kind text, p_tenant_limit integer, p_user_limit integer)	true	
+F	has_role(t uuid, roles member_role[])	true	authenticated:EXECUTE
+F	invite_create_for_worker(p_tenant uuid, p_worker uuid, p_token_hash text, p_role member_role, p_display_name text, p_email text, p_channel text, p_created_by uuid, p_expires_at timestamp with time zone)	true	
+F	invite_join(p_token_hash text, p_user uuid, p_email text)	true	
+F	invite_join_code_check(p_invite uuid, p_email text, p_code_hash text, p_generation integer)	true	
+F	invite_join_code_issue(p_invite uuid, p_email text, p_code_hash text, p_ttl_min integer)	true	
+F	invite_peek(p_token_hash text)	true	
+F	invite_revoke(p_tenant uuid, p_invite uuid)	true	authenticated:EXECUTE
+F	is_member(t uuid)	true	authenticated:EXECUTE
+F	join_code_check(p_code text)	true	authenticated:EXECUTE
+F	join_code_issue(p_tenant uuid, p_days integer)	true	authenticated:EXECUTE
+F	join_code_revoke(p_tenant uuid, p_cancel_pending boolean)	true	authenticated:EXECUTE
+F	join_request_cancel(p_id uuid)	true	authenticated:EXECUTE
+F	join_request_create(p_code text, p_note text, p_confirmed_name text, p_disclosure_version text)	true	authenticated:EXECUTE
+F	join_request_decide(p_id uuid, p_approve boolean, p_role text)	true	authenticated:EXECUTE
+F	join_request_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	join_request_mine()	true	authenticated:EXECUTE
+F	kotae_session_retention_status()	true	authenticated:EXECUTE
+F	ledger_bank_get(p_tenant uuid)	true	authenticated:EXECUTE
+F	ledger_bank_save(p_tenant uuid, p_base_version integer, p_payload jsonb)	true	authenticated:EXECUTE
+F	ledger_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	ledger_save(p_tenant uuid, p_site uuid, p_base_version integer, p_juchu jsonb, p_dekidaka jsonb)	true	authenticated:EXECUTE
+F	ledger_settings_get(p_tenant uuid)	true	authenticated:EXECUTE
+F	ledger_settings_save(p_tenant uuid, p_base_version integer, p_payload jsonb)	true	authenticated:EXECUTE
+F	login_user_by_email(p_email text)	true	
+F	master_delete(p_tenant uuid, p_request uuid, p_kind text, p_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	master_fields(p_kind text, p_money boolean)	false	
+F	master_hide(p_tenant uuid, p_request uuid, p_kind text, p_id uuid, p_base_version integer, p_hide boolean)	true	authenticated:EXECUTE
+F	master_hold_member(p_tenant uuid)	true	
+F	master_is_admin(t uuid)	true	
+F	master_is_money_key(k text)	false	
+F	master_kind_ok(p_kind text)	false	
+F	master_list(p_tenant uuid, p_kind text, p_query text, p_limit integer, p_after_name text, p_after_id uuid, p_include_hidden boolean)	true	authenticated:EXECUTE
+F	master_lock(p_tenant uuid, p_kind text, p_id uuid)	true	
+F	master_log(p_tenant uuid, p_op text, p_kind text, p_id uuid, p_before jsonb, p_after jsonb)	true	
+F	master_norm_text(t text)	false	authenticated:EXECUTE
+F	master_num(p jsonb, k text)	false	
+F	master_out(p_tenant uuid, p_kind text, r jsonb, p_money boolean, p_wages boolean)	true	
+F	master_payload_error(p_tenant uuid, p_kind text, p jsonb, p_new boolean, p_money boolean, p_wages boolean, p_admin boolean)	true	
+F	master_request_prior(p_tenant uuid, p_request uuid, p_hash text, p_kind text, p_need_admin boolean)	true	
+F	master_request_record(p_tenant uuid, p_request uuid, p_op text, p_kind text, p_id uuid, p_hash text, p_result jsonb)	true	
+F	master_row(p_tenant uuid, p_kind text, p_id uuid, p_lock boolean)	true	
+F	master_same_names(p_tenant uuid, p_kind text, p_items jsonb)	true	authenticated:EXECUTE
+F	master_save(p_tenant uuid, p_request uuid, p_kind text, p_id uuid, p_base_version integer, p_item jsonb)	true	authenticated:EXECUTE
+F	master_table(p_kind text)	false	
+F	master_txt(p jsonb, k text)	false	
+F	master_type_sql(p_kind text)	false	
+F	master_usage(p_tenant uuid, p_kind text, p_id uuid)	true	
+F	master_usage_counts(p_tenant uuid, p_kind text, p_id uuid)	true	authenticated:EXECUTE
+F	master_write(p_tenant uuid, p_kind text, p_id uuid, p jsonb, p_new boolean, p_admin boolean, p_wages boolean, p_isadm boolean)	true	
+F	member_caller_role(p_tenant uuid)	true	
+F	member_link_worker(p_tenant uuid, p_user uuid, p_worker uuid)	true	authenticated:EXECUTE
+F	member_reactivate(p_tenant uuid, p_user uuid)	true	authenticated:EXECUTE
+F	member_role_label(r member_role)	false	authenticated:EXECUTE
+F	member_set_name(p_tenant uuid, p_user uuid, p_name text)	true	authenticated:EXECUTE
+F	member_set_role(p_tenant uuid, p_user uuid, p_kind text)	true	authenticated:EXECUTE
+F	member_unlink_worker(p_tenant uuid, p_user uuid)	true	authenticated:EXECUTE
+F	member_workers(p_tenant uuid)	true	authenticated:EXECUTE
+F	members_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	pipeline_delete(p_tenant uuid, p_request uuid, p_item_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	pipeline_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	pipeline_save(p_tenant uuid, p_request uuid, p_item_id uuid, p_base_version integer, p_item jsonb)	true	authenticated:EXECUTE
+F	receipt_cancel(p_tenant uuid, p_request uuid, p_receipt uuid)	true	authenticated:EXECUTE
+F	receipt_cleanup_done(p_tenant uuid, p_receipt uuid)	true	
+F	receipt_cleanup_due(p_limit integer, p_grace_seconds integer)	true	
+F	receipt_commit(p_tenant uuid, p_receipt uuid)	true	authenticated:EXECUTE
+F	receipt_consent_accept(p_tenant uuid, p_version text, p_document_sha256 text, p_surface text)	true	authenticated:EXECUTE
+F	receipt_consent_status(p_tenant uuid, p_version text)	true	authenticated:EXECUTE
+F	receipt_list(p_tenant uuid, p_from date, p_to date, p_schedule uuid)	true	authenticated:EXECUTE
+F	receipt_mark_verified(p_tenant uuid, p_receipt uuid, p_size integer, p_sha text, p_mime text)	true	
+F	receipt_ocr_gate(p_tenant uuid, p_schedule uuid, p_occ_date date)	true	authenticated:EXECUTE
+F	receipt_reserve(p_tenant uuid, p_request uuid, p_payload jsonb)	true	authenticated:EXECUTE
+F	receipt_upload_target(p_tenant uuid, p_receipt uuid)	true	authenticated:EXECUTE
+F	receipt_view_target(p_tenant uuid, p_receipt uuid)	true	authenticated:EXECUTE
+F	receipt_withdraw(p_tenant uuid, p_request uuid, p_receipt uuid)	true	authenticated:EXECUTE
+F	release_invite(p_invite uuid)	true	
+F	report_approval_list(p_tenant uuid, p_from date, p_to date)	true	authenticated:EXECUTE
+F	report_approve(p_tenant uuid, p_report_id uuid, p_version integer, p_note text)	true	authenticated:EXECUTE
+F	report_delete(p_tenant uuid, p_request uuid, p_report_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	report_link_receipt(p_tenant uuid, p_request uuid, p_report_id uuid, p_receipt_id uuid)	true	authenticated:EXECUTE
+F	report_list(p_tenant uuid, p_from date, p_to date)	true	authenticated:EXECUTE
+F	report_receipt_list(p_tenant uuid, p_report_id uuid)	true	authenticated:EXECUTE
+F	report_reopen(p_tenant uuid, p_request uuid, p_report_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	report_save(p_tenant uuid, p_request uuid, p_report_id uuid, p_base_version integer, p_payload jsonb)	true	authenticated:EXECUTE
+F	report_submit(p_tenant uuid, p_request uuid, p_report_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	report_unapprove(p_tenant uuid, p_report_id uuid, p_version integer, p_reason text)	true	authenticated:EXECUTE
+F	report_unlink_receipt(p_tenant uuid, p_request uuid, p_report_id uuid, p_receipt_id uuid)	true	authenticated:EXECUTE
+F	revoke_user_sessions(p_user uuid)	true	
+F	schedule_append_only()	false	
+F	schedule_apply_resources(p_tenant uuid, p_sid uuid, p jsonb)	true	
+F	schedule_can_view_unclassified(p_tenant uuid)	true	
+F	schedule_catalog_search(p_tenant uuid, p_type text, p_query text, p_limit integer, p_after_name text, p_after_id uuid)	true	authenticated:EXECUTE
+F	schedule_delete(p_tenant uuid, p_request uuid, p_schedule_id uuid, p_base_version integer)	true	authenticated:EXECUTE
+F	schedule_is_converted(p_tenant uuid, p_id uuid, p_legacy_source text)	true	
+F	schedule_is_uuid(x jsonb)	false	
+F	schedule_json(p_tenant uuid, p_id uuid)	true	
+F	schedule_jt(x jsonb)	false	
+F	schedule_legacy_cell(p_cells jsonb, p_index integer)	false	
+F	schedule_legacy_header_ok(p_header jsonb)	false	
+F	schedule_legacy_parse_resources(p_cells jsonb)	false	
+F	schedule_legacy_repair(p_tenant uuid, p_request uuid, p_item_key text, p_raw jsonb, p_expect jsonb, p_input jsonb)	true	authenticated:EXECUTE
+F	schedule_legacy_repair_allowed(p_tenant uuid)	true	
+F	schedule_legacy_repair_append_only()	false	authenticated:EXECUTE,PUBLIC:EXECUTE
+F	schedule_legacy_repair_brief(p_tenant uuid, p_id uuid)	true	
+F	schedule_legacy_repair_kind_for(p_reason text)	false	
+F	schedule_legacy_repair_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	schedule_legacy_repair_state(p_tenant uuid, p_legacy_id text, p_src text)	true	
+F	schedule_legacy_review_sha(r schedule_legacy_review)	false	
+F	schedule_legacy_sheet_source(p_tenant uuid)	true	
+F	schedule_list(p_tenant uuid, p_from date, p_to date)	true	authenticated:EXECUTE
+F	schedule_lock(p_tenant uuid, p_schedule_id uuid)	true	
+F	schedule_migration_log_check()	false	
+F	schedule_notes_json(p_tenant uuid, p_id uuid)	true	
+F	schedule_notes_json_as(p_tenant uuid, p_id uuid, p_ok boolean)	true	
+F	schedule_payload_error(p_tenant uuid, p_sid uuid, p_create boolean, p jsonb)	true	
+F	schedule_request_prior(p_tenant uuid, p_request uuid, p_hash text)	true	
+F	schedule_request_record(p_tenant uuid, p_request uuid, p_op text, p_id uuid, p_hash text, p_result jsonb)	true	
+F	schedule_request_reproject(p_tenant uuid, r jsonb)	true	
+F	schedule_request_strip(r jsonb)	false	
+F	schedule_resource_value_error(p_tenant uuid, p_type text, r jsonb)	true	
+F	schedule_review_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	schedule_save(p_tenant uuid, p_request uuid, p_schedule_id uuid, p_base_version integer, p_payload jsonb)	true	authenticated:EXECUTE
+F	schedule_save_imported(p_tenant uuid, p_request uuid, p_schedule_id uuid, p_base_version integer, p_payload jsonb, p_app text, p_source uuid)	true	authenticated:EXECUTE
+F	schedule_sync_bump(p_tenants uuid[])	true	
+F	schedule_sync_state(p_tenant uuid)	true	authenticated:EXECUTE
+F	schedule_sync_touch()	true	
+F	schedule_sync_touch_tenant()	true	
+F	session_alive()	true	authenticated:EXECUTE
+F	session_verified()	true	authenticated:EXECUTE
+F	site_library_can_read(p_tenant uuid)	true	authenticated:EXECUTE
+F	site_library_claim_reap_v2(p_run uuid, p_tenant uuid, p_limit integer, p_lease interval)	true	
+F	site_library_claim_reapable(p_tenant uuid, p_limit integer)	true	
+F	site_library_cleanup_run_finish(p_run uuid, p_claimed integer, p_deleted integer, p_retained integer, p_errors jsonb)	true	
+F	site_library_cleanup_run_start(p_run uuid, p_scope uuid)	true	
+F	site_library_config(p_tenant uuid)	true	
+F	site_library_confirm_upload(p_tenant uuid, p_input jsonb)	true	authenticated:EXECUTE
+F	site_library_health(p_tenant uuid)	true	
+F	site_library_reap(p_files uuid[])	true	
+F	site_library_record_reap(p_file uuid, p_lease uuid, p_run uuid, p_result text)	true	
+F	site_library_rpc(p_tenant uuid, p_action text, p_input jsonb)	true	authenticated:EXECUTE
+F	site_library_verify(p_file uuid, p_hash text, p_size bigint)	true	
+F	site_pipeline_items(p_tenant uuid)	true	
+F	site_pipeline_row_json(r site_pipeline)	false	
+F	site_pipeline_site_status(p_stage text)	false	authenticated:EXECUTE
+F	site_pipeline_text_key(p text)	false	authenticated:EXECUTE
+F	site_span_list(p_tenant uuid)	true	authenticated:EXECUTE
+F	touch_updated_at()	false	authenticated:EXECUTE,anon:EXECUTE,PUBLIC:EXECUTE
+F	trade_master_hide(p_tenant uuid, p_id uuid, p_base_version integer, p_hidden boolean)	true	authenticated:EXECUTE
+F	trade_master_list(p_tenant uuid, p_include_hidden boolean)	true	authenticated:EXECUTE
+F	trade_master_save(p_tenant uuid, p_id uuid, p_base_version integer, p_item jsonb)	true	authenticated:EXECUTE
+F	ukerunja_import_dupes(p_tenant uuid)	true	authenticated:EXECUTE
+G	business_partners	TRUNCATE,DELETE,UPDATE,SELECT,INSERT,TRIGGER,REFERENCES	authenticated
+G	catalog_items	TRUNCATE,DELETE,UPDATE,SELECT,INSERT,TRIGGER,REFERENCES	authenticated
+G	cost_plan_lines	TRIGGER,REFERENCES,TRUNCATE,DELETE,UPDATE,SELECT,INSERT	authenticated
+G	daily_report_lines	REFERENCES,TRUNCATE,DELETE,UPDATE,SELECT,INSERT,TRIGGER	authenticated
+G	daily_reports	REFERENCES,INSERT,SELECT,UPDATE,DELETE,TRUNCATE,TRIGGER	authenticated
+G	estimate_lines	TRIGGER,INSERT,SELECT,UPDATE,DELETE,TRUNCATE,REFERENCES	authenticated
+G	estimates	INSERT,SELECT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER	authenticated
+G	invites	DELETE,INSERT,TRUNCATE,REFERENCES,TRIGGER	authenticated
+G	migration_issues	SELECT,TRIGGER,REFERENCES,TRUNCATE,INSERT,DELETE,UPDATE	authenticated
+G	partner_contacts	INSERT,TRIGGER,REFERENCES,TRUNCATE,DELETE,UPDATE,SELECT	authenticated
+G	schedule_resources	SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER	authenticated
+G	schedules	INSERT,SELECT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER	authenticated
+G	site_contract_items	TRIGGER,DELETE,TRUNCATE,INSERT,REFERENCES,UPDATE,SELECT	authenticated
+G	site_pipeline	TRIGGER,TRUNCATE,REFERENCES,SELECT	authenticated
+G	sites	DELETE,INSERT,SELECT,UPDATE,TRUNCATE,REFERENCES,TRIGGER	authenticated
+G	tenant_memberships	DELETE,TRUNCATE,REFERENCES,TRIGGER,INSERT,UPDATE	authenticated
+G	tenants	DELETE,UPDATE,TRUNCATE,REFERENCES,TRIGGER,INSERT,SELECT	authenticated
+G	worker_private	UPDATE,SELECT,INSERT,DELETE,TRUNCATE,REFERENCES,TRIGGER	authenticated
+G	workers	TRIGGER,SELECT,UPDATE,DELETE,TRUNCATE,INSERT,REFERENCES	authenticated
+P	business_partners.business_partners_select	SELECT/authenticated	can_view_business(tenant_id) || 
+P	catalog_items.catalog_items_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	cost_plan_lines.cost_plan_lines_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	daily_report_lines.daily_report_lines_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	daily_reports.daily_reports_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	estimate_lines.estimate_lines_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	estimates.estimates_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	invites.invites_select	SELECT/authenticated	has_role(tenant_id, ARRAY['owner'::member_role, 'office'::member_role]) || 
+P	migration_issues.migration_issues_select	SELECT/public	has_role(tenant_id, ARRAY['owner'::member_role, 'office'::member_role]) || 
+P	partner_contacts.partner_contacts_select	SELECT/authenticated	can_view_business(tenant_id) || 
+P	schedule_resources.schedule_resources_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	schedules.schedules_select	SELECT/authenticated	can_view_business(tenant_id) || 
+P	site_contract_items.site_contract_items_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	site_pipeline.site_pipeline_select	SELECT/authenticated	can_view_business(tenant_id) || 
+P	sites.sites_select	SELECT/authenticated	can_view_money(tenant_id) || 
+P	tenant_memberships.memberships_select	SELECT/public	((user_id = auth.uid()) OR has_role(tenant_id, ARRAY['owner'::member_role, 'office'::member_role])) || 
+P	tenants.tenants_select	SELECT/public	is_member(id) || 
+P	worker_private.worker_private_select	SELECT/authenticated	can_view_wages(tenant_id) || 
+P	workers.workers_select	SELECT/authenticated	can_view_business(tenant_id) || 
